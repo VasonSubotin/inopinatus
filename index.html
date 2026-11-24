@@ -4,12 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SEAQR — Discovery of novel forms of life</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=solution-unwrap" />
+  <script src="hero-motion.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="index.html"><img src="assets/logo-nav.png" alt="SEAQR" /></a>
+      <a class="brand" href="index.html" aria-label="SEAQR home">
+        <img src="assets/logo-nav.png" alt="" />
+        <span class="brand-name">SEAQR<span class="brand-dot">.</span></span>
+      </a>
       <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
       <nav class="nav-links">
         <a href="index.html" class="active">Home</a>
@@ -21,35 +25,75 @@
     </div>
   </header>
 
-  <section class="hero">
-    <div class="hero-media"><img src="assets/hero.png" alt="Ocean wildlife tracking" /></div>
-    <div class="hero-content">
-      <h1>Discovery of novel forms of life in ocean and atmosphere.</h1>
-    </div>
-  </section>
+  <div class="hero-sequence">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-film">
+        <div class="hero-image" role="img" aria-label="Recorded optical scene with original point-tracking output"></div>
+        <video
+          class="hero-video"
+          data-src="assets/hero/airspace-observation.mp4"
+          poster="assets/hero/airspace-observation.webp"
+          muted
+          loop
+          playsinline
+          preload="none"
+          aria-hidden="true"
+          tabindex="-1"
+        ></video>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span class="orange-line" aria-hidden="true"></span> Our vision / SEAQR</p>
+        <h1 id="hero-title">A World of Connected Awareness<span class="orange">.</span></h1>
+        <p class="hero-description">SEAQR builds sensing systems that detect, track, and record what happens across air, land, and sea — so defense, infrastructure, and science can act on evidence, not guesswork.</p>
+        <div class="mission-hero-actions">
+          <a class="button orange-button" href="#solutions">Explore our solutions <span aria-hidden="true">↗</span></a>
+          <a class="hero-hardware-link" href="products.html">Explore our systems <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom">
+        <a href="#technology" class="scroll-link"><span class="scroll-circle" aria-hidden="true">↓</span> About the technology</a>
+        <div class="hero-domains">
+          <span>Defense</span>
+          <span>Infrastructure</span>
+          <span>Research</span>
+        </div>
+      </div>
+      <div class="hero-film-controls">
+        <span class="film-context">Point-tracking research<br><span>Recorded output / detail view</span></span>
+        <button class="film-toggle" hidden type="button" aria-label="Play background video">
+          <span class="film-toggle-icon" aria-hidden="true">▶</span>
+          <span class="film-toggle-label">Play film</span>
+        </button>
+      </div>
+      <div class="hero-outro" aria-hidden="true">
+        <span>Observe. Understand. Discover.</span>
+        <span class="mono">OBSERVATION → UNDERSTANDING</span>
+      </div>
+    </section>
+  </div>
 
-  <section class="section light">
+  <section class="section light" id="technology">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">About the Technology</p>
-        <h2 class="section-title">Built for the Ocean</h2>
-        <p class="section-copy">We provide durable enclosures that can be placed on any platform and survive hostile ocean conditions, generating valuable big data in the ocean.</p>
+        <h2 class="section-title">Built for Real-World Environments</h2>
+        <p class="section-copy">We develop hardware integrated with advanced software and AI to detect, identify, and track objects across maritime and terrestrial environments. Our systems operate in challenging conditions, supporting scientific research, environmental monitoring, and security applications while generating valuable real-world data.</p>
       </div>
       <div class="cards-3">
         <article class="feature-card">
           <div class="icon-chip"><img src="assets/icon-hook.svg" alt="" /></div>
-          <h3>Durable Enclosures</h3>
-          <p>Our hardware is designed to survive the most hostile ocean conditions, deployable on any maritime platform.</p>
+          <h3>Multi-Sensor Hardware</h3>
+          <p>Our sensing systems integrate optical, thermal, acoustic, and radar technologies, enabling reliable detection and tracking across challenging maritime and terrestrial environments.</p>
         </article>
         <article class="feature-card">
           <div class="icon-chip"><img src="assets/icon-web.svg" alt="" /></div>
-          <h3>Atlantic Deployment</h3>
-          <p>Successfully operated deployments in the Atlantic Ocean (October 2025) in collaboration with Noosphera.</p>
+          <h3>Multimodal Data Integration</h3>
+          <p>Our software collects, synchronizes, and integrates data from multiple sensor modalities, providing a unified foundation for real-time monitoring, analysis, and intelligent decision-making.</p>
         </article>
         <article class="feature-card">
           <div class="icon-chip"><img src="assets/icon-stack.svg" alt="" /></div>
-          <h3>Big Data Generation</h3>
-          <p>We generate massive datasets from ocean environments, enabling unprecedented maritime intelligence.</p>
+          <h3>AI-Powered Intelligence</h3>
+          <p>We generate rich, multimodal datasets to train and continuously improve AI models for object detection, classification, and tracking across diverse environments.</p>
         </article>
       </div>
     </div>
@@ -102,45 +146,64 @@
     </div>
   </section>
 
-  <section class="section solution-section">
+  <section class="section solution-section" id="solutions">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">The Solution</p>
         <h2 class="section-title">Sensing systems. Built to scale.</h2>
         <p class="section-copy">Mesh sensors for data collection, detection and tracking, and monitoring — for ground and maritime surveillance.</p>
       </div>
-      <div class="solution-cards">
+      <div class="solution-cards solution-cards-3">
         <a class="solution-card" href="products.html">
           <div class="solution-card-media"><img class="solution-card-media-top" src="assets/tier1.png" alt="Boxed optical system" /></div>
           <p class="solution-card-label">Tier 0 / Focused observation</p>
           <h3>Boxed optical system</h3>
           <p class="solution-card-sub">Optical observation · Jetson edge AI</p>
           <p class="solution-card-body">Jetson-powered optical recording and object detection for a focused observation task, including marine species and scientific fieldwork.</p>
+          <div class="solution-card-unwrap">
+            <div class="solution-card-unwrap-inner">
+              <p class="solution-card-unwrap-label">Model One · what the unit includes</p>
+              <ul class="solution-card-unwrap-list">
+                <li><strong>Edge AI in the box.</strong> An NVIDIA Jetson AGX Orin 64GB runs the SEAQR AI Fusion Engine inside the enclosure, so detection, tracking, and identification happen on site with no external computer.</li>
+                <li><strong>Thermal, day and night.</strong> A FLIR Boson+ 640×512 radiometric camera with a 95° lens holds targets in darkness and poor visibility, behind a sealed AR-coated window.</li>
+                <li><strong>Two optical cameras.</strong> ZWO ASI174MM monochrome and ASI676MC colour, with a 2.8–12 mm varifocal lens set when the unit is installed, add texture and colour for identification.</li>
+                <li><strong>Position on every detection.</strong> A BNO055 9-axis IMU and an Ultimate GPS keep the track stable and geotag what the cameras see.</li>
+                <li><strong>Cooperative air traffic.</strong> An onboard ADS-B receiver lines up broadcasting aircraft with the AI’s own thermal and optical tracks.</li>
+                <li><strong>Optional 50 TB storage.</strong> The unit can be fitted with 50 TB of onboard storage so raw and fused sensor data are kept on site for later review, instead of depending on a live link.</li>
+                <li><strong>One sealed field unit.</strong> Heat-pipe cooling pulls Jetson heat out of the housing so inference can run continuously on a vehicle, UAV, or tripod. Sold as that single integrated kit — compute, thermal, optical, navigation, and ADS-B together — not as separate sensors.</li>
+              </ul>
+            </div>
+          </div>
           <span class="solution-card-link">Explore Tier 0 <span aria-hidden="true">↗</span></span>
         </a>
         <a class="solution-card" href="products.html">
-          <div class="solution-card-media solution-card-media-zoom-out"><img src="assets/hw_tier2.png" alt="Visual–acoustic array" /></div>
-          <p class="solution-card-label">Tier 1 / Site monitoring</p>
-          <h3>Visual–acoustic array</h3>
-          <p class="solution-card-sub">More cameras &amp; sensors · No radar</p>
-          <p class="solution-card-body">A larger camera and sensor configuration for operational-area coverage, low-light observation, and cross-checking detections. Jetson processing runs onboard.</p>
-          <span class="solution-card-link">Explore Tier 1 <span aria-hidden="true">↗</span></span>
-        </a>
-        <a class="solution-card" href="products.html">
           <div class="solution-card-media solution-card-media-zoom-out"><img src="assets/Three-Device Sensor Suite.png" alt="A connected site picture" /></div>
-          <p class="solution-card-label">Tier 2 / With Radar</p>
+          <p class="solution-card-label">Tier 1 / With Radar</p>
           <h3>A connected site picture</h3>
           <p class="solution-card-sub">Visual · Acoustic · Partner radar</p>
           <p class="solution-card-body">Extend the visual–acoustic configuration with partner radar for defense and infrastructure observation, with integration scoped to the site.</p>
-          <span class="solution-card-link">Explore Tier 2 <span aria-hidden="true">↗</span></span>
+          <div class="solution-card-unwrap">
+            <div class="solution-card-unwrap-inner">
+              <p class="solution-card-unwrap-label">Tier 1 · video, acoustic, and radar</p>
+              <ul class="solution-card-unwrap-list">
+                <li><strong>Video — Model Three.</strong> Two NVIDIA Jetson AGX Orin modules run the AI Fusion Engine in a sealed, heat-pipe-cooled enclosure, with more compute headroom and a second module if one is busy.</li>
+                <li><strong>Wider day and night view.</strong> Four FLIR Boson thermal cameras in two pods and three Basler 12 MP colour cameras cover a broader field than Model One, with IMU, dual-antenna GNSS/RTK, ADS-B, 5G/LTE backhaul, LoRa between nodes, and 8 TB of removable storage.</li>
+                <li><strong>Acoustic bearing.</strong> A passive tetrahedral array of four microphones gives azimuth and elevation to electric drones and FPV aircraft from a single post, to within single-digit degrees, and emits nothing.</li>
+                <li><strong>Acoustic position.</strong> A second unit on a known baseline, about 20 m, turns those bearings into a near-real-time position. On-device ML reports type, bearing, confidence, and time over cellular, GNSS, and optional LoRa.</li>
+                <li><strong>Passive radar.</strong> AISAR P360 nodes hear a drone and its pilot by their radio links, out to about 20 km depending on the link, with 360° coverage and no emission of their own.</li>
+                <li><strong>One track per target.</strong> Close-in active radar then follows radio-silent and fibre-optic FPV in 3D, and the mesh fuses passive and active detections into a single track for the operator or an interceptor.</li>
+              </ul>
+            </div>
+          </div>
+          <span class="solution-card-link">Explore Tier 1 <span aria-hidden="true">↗</span></span>
         </a>
         <a class="solution-card" href="products.html">
           <div class="solution-card-media solution-card-media-zoom-out"><img src="assets/sensormesh.png" alt="Detect track and destroy" /></div>
-          <p class="solution-card-label">Tier 3 / Partner intercept</p>
+          <p class="solution-card-label">Tier 2 / Partner intercept</p>
           <h3>Detect track and destroy</h3>
           <p class="solution-card-sub">Visual · Acoustic · Radar · Partner interceptors</p>
           <p class="solution-card-body">With partner-provided interceptors for defended sites, while SEAQR sensing handles detection, tracking, and the shared operational picture.</p>
-          <span class="solution-card-link">Explore Tier 3 <span aria-hidden="true">↗</span></span>
+          <span class="solution-card-link">Explore Tier 2 <span aria-hidden="true">↗</span></span>
         </a>
       </div>
     </div>
@@ -248,9 +311,10 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/logo-footer.png" alt="SEAQR" />
-          <h3>SEAQR is a registered 501(c)(3) non-profit organization</h3>
-          <p>All donations are tax deductible. Federal Tax ID: 83-0784739</p>
+          <div class="footer-brand-row">
+            <img src="assets/logo-footer.png" alt="SEAQR" />
+            <h3>SEAQR</h3>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>

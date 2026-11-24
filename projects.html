@@ -9,7 +9,10 @@
 <body>
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="index.html"><img src="assets/logo-nav.png" alt="SEAQR" /></a>
+      <a class="brand" href="index.html" aria-label="SEAQR home">
+        <img src="assets/logo-nav.png" alt="" />
+        <span class="brand-name">SEAQR<span class="brand-dot">.</span></span>
+      </a>
       <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
@@ -38,11 +41,23 @@
   <section class="section dark projects-list" id="projects">
     <div class="container">
       <div class="section-head">
-        <h2 class="section-title">Explore Our Active Projects</h2>
+        <h2 class="section-title">Active Projects</h2>
         <p class="section-copy">Advancing marine AI technology across the globe through innovative partnerships and cutting-edge research.</p>
       </div>
-      <div class="project-cards">
-        <article class="project-card">
+      <div class="project-cards" id="project-cards">
+        <a class="project-card" href="ukraine-cip-project.html">
+          <div class="project-card-media"><img src="assets/criticalprotection.png" alt="Critical Infrastructure Protection for Miltech Projects in Ukraine" /></div>
+          <div class="project-card-meta">
+            <span><img src="assets/icon-calendar.svg" alt="" /> Ongoing</span>
+            <span><img src="assets/icon-pin.svg" alt="" /> Ukraine</span>
+          </div>
+          <h3>Critical Infrastructure Protection for Miltech Projects in Ukraine</h3>
+          <p class="project-card-sub">Partnership with SkyNet · Visual sensing integration</p>
+          <p class="project-card-body">With SkyNet, we integrate visual sensors into their system to strengthen detection quality, extend observation range, and improve object recognition at distance for critical infrastructure and miltech sites.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="project-card" href="noosfera-project.html">
           <div class="project-card-media"><img src="assets/proj-1.png" alt="Research Vessel Noosfera" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> October 31, 2025</span>
@@ -51,29 +66,56 @@
           <h3>Research Vessel Noosfera</h3>
           <p class="project-card-sub">Multi-Whale Detection and Tracking with Noosfera</p>
           <p class="project-card-body">Together with the National Antarctic Scientific Center of Ukraine, we deployed our AI system aboard the research vessel Noosfera for real-time detection and tracking of cetaceans across vast oceanic regions, enabling better conservation efforts and behavioral research in Antarctic waters.</p>
-        </article>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
 
-        <article class="project-card">
+        <a class="project-card" href="baltic-project.html">
           <div class="project-card-media"><img src="assets/proj-2.png" alt="Baltic Sea Research" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> June 06, 2025</span>
             <span><img src="assets/icon-pin.svg" alt="" /> Stockholm, Sweden</span>
           </div>
           <h3>Baltic Sea Research</h3>
-          <p class="project-card-sub">UAP Research with NORDITA</p>
-          <p class="project-card-body">Collaborative research initiative with NORDITA (Nordic Institute for Theoretical Physics) applying anomaly detection algorithms to multimodal data collected in the Baltic Sea.</p>
-        </article>
+          <p class="project-card-sub">Visual sensing with NORDITA</p>
+          <p class="project-card-body">We deployed visual sensors with the NORDITA team in the Baltic Sea to support their research — field imagery and onboard sensing for educational and scientific use.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
 
-        <article class="project-card">
-          <div class="project-card-media"><img src="assets/proj-3.png" alt="Ocean Monitoring" /></div>
+        <a class="project-card" href="big-data-project.html">
+          <div class="project-card-media"><img src="assets/UAP2.png" alt="Big Data for Anomaly Identification" /></div>
           <div class="project-card-meta">
-            <span><img src="assets/icon-calendar.svg" alt="" /> August 30, 2025</span>
-            <span><img src="assets/icon-pin.svg" alt="" /> Ukraine</span>
+            <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
+            <span><img src="assets/icon-pin.svg" alt="" /> Location TBD</span>
           </div>
-          <h3>Ocean Monitoring</h3>
-          <p class="project-card-sub">Aerial Detection and Tracking System</p>
-          <p class="project-card-body">Advanced AI-powered defense technology for real-time detection and tracking of airborne targets, enabling early warning systems and predictive analysis of potential aerial threats to enhance national security and air defense capabilities.</p>
-        </article>
+          <h3>Big Data for Anomaly Identification</h3>
+          <p class="project-card-sub">Visual · Acoustic · Partner radar</p>
+          <p class="project-card-body">Extend the visual–acoustic configuration with partner radar for defense and infrastructure observation, with integration scoped to the site.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="project-card" href="other-minds-project.html">
+          <div class="project-card-media project-card-media-contain"><img src="assets/sensormesh.png" alt="Aerial surveillance with Other Minds" /></div>
+          <div class="project-card-meta">
+            <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
+            <span><img src="assets/icon-pin.svg" alt="" /> Location TBD</span>
+          </div>
+          <h3>Aerial surveillance with Other Minds</h3>
+          <p class="project-card-sub">Visual · Acoustic · Radar · Partner interceptors</p>
+          <p class="project-card-body">With partner-provided interceptors for defended sites, while SEAQR sensing handles detection, tracking, and the shared operational picture.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="project-card" href="eu-miltech-project.html">
+          <div class="project-card-media"><img src="assets/eu-miltech/annotated_05.jpg" alt="AI and Software for Miltech Projects in the EU" /></div>
+          <div class="project-card-meta">
+            <span><img src="assets/icon-calendar.svg" alt="" /> Active project</span>
+            <span><img src="assets/icon-pin.svg" alt="" /> European Union</span>
+          </div>
+          <h3>AI and Software for Miltech Projects in the EU</h3>
+          <p class="project-card-sub">Optical flow · Camera mesh · European partner</p>
+          <p class="project-card-body">Optical-flow software for a mesh of single-camera units — edge detection and tracking developed with our European partner.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
       </div>
     </div>
   </section>
@@ -145,9 +187,10 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/logo-footer.png" alt="SEAQR" />
-          <h3>SEAQR is a registered 501(c)(3) non-profit organization</h3>
-          <p>All donations are tax deductible. Federal Tax ID: 83-0784739</p>
+          <div class="footer-brand-row">
+            <img src="assets/logo-footer.png" alt="SEAQR" />
+            <h3>SEAQR</h3>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Big Data for Anomaly Identification — SEAQR</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="index.html" aria-label="SEAQR home">
+        <img src="assets/logo-nav.png" alt="" />
+        <span class="brand-name">SEAQR<span class="brand-dot">.</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="teams.html">Team</a>
+        <a href="news.html">News</a>
+        <a href="products.html">Products</a>
+        <a href="projects.html" class="active">Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="story-page">
+    <div class="story-intro">
+    <div class="story-hero">
+      <div class="story-hero-media">
+        <img src="assets/UAP2.png" alt="Big Data for Anomaly Identification" />
+      </div>
+      <div class="story-hero-copy">
+        <span class="story-badge">Active project</span>
+        <p class="story-meta">With DIRI · Ukraine</p>
+        <h1>Big Data for Anomaly Identification</h1>
+        <p class="story-lead">
+        Together with the
+        <strong>Defense Intelligence Research Institute (DIRI), Kyiv, Ukraine</strong>,
+        we conduct continuous sky monitoring at sites with frequent sightings of unidentified objects. We collect large-scale observational data using ground-based sensors and apply AI to detect, track, and identify anomalous aerial objects, recording their timestamps, unique IDs, detection confidence, and kinematic parameters.
+      </p>
+      </div>
+    </div>
+
+    <div class="story-body">
+      <h2>What This Project Covers</h2>
+      <p>
+        In collaboration with DIRI, we deploy wide-angle, ground-based sensor nodes at locations with frequent reports of unidentified aerial objects. These nodes collect large volumes of sky observation data, while onboard AI models detect, classify, and track aerial objects, including drones, aircraft, and unidentified objects.
+      </p>
+      <p>
+        Each track is assigned a unique ID, confidence score, and estimated speed in pixels per second. The collected data forms a structured archive for further scientific analysis, anomaly identification, and AI model development.
+      </p>
+
+      <h2>Field Results — Multi-Object Sky Tracking</h2>
+      <p>Live footage from the deployment demonstrates simultaneous tracking of objects with different speeds and headings, continuous tracking of high-interest objects, and classification of dense aerial traffic.</p>
+      <div class="project-video-grid project-video-grid-3">
+        <figure class="project-result-card">
+          <img src="assets/big-data/yablunivka_one.jpg" alt="Multi-object tracks in open sky — IDs 243, 247, 248" />
+          <figcaption>
+            <strong>Multi-object tracks in open sky</strong>
+            Three simultaneous tracks over cloud field — each with trajectory and live kinematics (≈65–297 px/f).
+          </figcaption>
+        </figure>
+        <figure class="project-result-card">
+          <img src="assets/big-data/yablunivka_two.jpg" alt="High-interest object track ID 387 with supporting tracks" />
+          <figcaption>
+            <strong>High-interest object + clutter tracks</strong>
+            Primary candidate (ID 387) kept in box while secondary long-range trajectories stay associated.
+          </figcaption>
+        </figure>
+        <figure class="project-result-card">
+          <img src="assets/big-data/yablunivka_three.jpg" alt="Dense multi-track morning sky with classified movers" />
+          <figcaption>
+            <strong>Dense traffic — classify what moves</strong>
+            Busy sky over rooftops: biological and other movers tagged with class/confidence for fast filtering.
+          </figcaption>
+        </figure>
+      </div>
+
+      <h2>Aerial AI Results — Anomaly Identification</h2>
+      <p>
+        Calibrated, time-stamped detections help bridge the gap between reported sightings and verifiable scientific observations.
+      </p>
+      <p>
+        We use supervised and unsupervised learning to identify anomalies in the sky. Supervised models recognize and classify known objects, while unsupervised methods identify unusual patterns and behavior that deviate from typical aerial activity.
+      </p>
+      <p>
+        This combined approach helps distinguish ordinary aerial traffic from anomalous events that warrant further scientific investigation.
+      </p>
+      <div class="project-result-grid">
+        <figure class="project-result-card">
+          <img src="assets/big-data/left_annotated.png" alt="Night-sky detection with object circled and zoomed inset" />
+          <figcaption>
+            <strong>Aerial AI detection</strong>
+            Long-range visual detection and classification of aerial targets.
+            <a href="https://drive.google.com/file/d/1oUzxjh0Ga_ZLbHERJ4OEPJEItmMKem4U/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch field video ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="project-result-card">
+          <img src="assets/big-data/observer_capture.png" alt="Observer camera capture of unidentified aerial object" />
+          <figcaption>
+            <strong>Field capture from a regular camera</strong>
+            Observer footage from a high-frequency sightings site — raw evidence for anomaly review.
+          </figcaption>
+        </figure>
+      </div>
+
+      <h2>Sensing approach</h2>
+      <ul class="story-points">
+        <li><strong>Partner</strong> — DIRI (Kyiv, Ukraine).</li>
+        <li><strong>Persistent visual coverage</strong> — wide-angle ground nodes for all-sky monitoring.</li>
+        <li><strong>Supervised + unsupervised AI</strong> — known-class recognition and anomaly discovery in sky imagery.</li>
+        <li><strong>Big-data archive</strong> — large-scale off-the-ground collections for scientific and operational review.</li>
+      </ul>
+
+      <a class="story-back" href="projects.html">← Back to projects</a>
+    </div>
+  </div>
+
+    <section class="story-related">
+      <h2>Explore More Projects</h2>
+      <div class="story-related-grid">
+        <a class="story-related-card" href="ukraine-cip-project.html">
+          <div class="story-related-media"><img src="assets/criticalprotection.png" alt="Critical Infrastructure Protection" /></div>
+          <div class="story-related-body">
+            <h3>Critical Infrastructure Protection</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+        <a class="story-related-card" href="noosfera-project.html">
+          <div class="story-related-media"><img src="assets/proj-1.png" alt="Research Vessel Noosfera" /></div>
+          <div class="story-related-body">
+            <h3>Research Vessel Noosfera</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+        <a class="story-related-card" href="baltic-project.html">
+          <div class="story-related-media"><img src="assets/proj-2.png" alt="Baltic Sea Research" /></div>
+          <div class="story-related-body">
+            <h3>Baltic Sea Research</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+        <a class="story-related-card is-current" href="big-data-project.html">
+          <div class="story-related-media"><img src="assets/three-device-sensor-suite.png" alt="Big Data for Anomaly Identification" /></div>
+          <div class="story-related-body">
+            <h3>Big Data for Anomaly Identification</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+        <a class="story-related-card" href="other-minds-project.html">
+          <div class="story-related-media"><img src="assets/sensormesh.png" alt="Aerial surveillance with Other Minds" /></div>
+          <div class="story-related-body">
+            <h3>Aerial Surveillance with Other Minds</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+        <a class="story-related-card" href="eu-miltech-project.html">
+          <div class="story-related-media"><img src="assets/proj-4.png" alt="AI and Software for Miltech Projects in the EU" /></div>
+          <div class="story-related-body">
+            <h3>AI and Software for EU Miltech</h3>
+            <span class="story-related-link">Read More <img src="assets/icon-arrow-right.svg" alt="" /></span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </article>
+
+  <section class="join-cta">
+    <div class="join-cta-inner">
+      <p class="join-cta-eyebrow">Newsletter</p>
+      <h2>Stay Updated</h2>
+      <p>Subscribe to receive the latest news, product updates, and industry insights directly in your inbox.</p>
+      <form class="join-cta-form" action="mailto:info@seaqr.org" method="post" enctype="text/plain">
+        <input type="email" name="email" placeholder="Enter your email address" required />
+        <button class="join-cta-btn" type="submit"><span>Subscribe Now</span><img src="assets/icon-arrow-right.svg" alt="" /></button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img src="assets/logo-footer.png" alt="SEAQR" />
+            <h3>SEAQR</h3>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="index.html">Home</a>
+          <a href="news.html">News</a>
+          <a href="teams.html">Teams</a>
+          <a href="projects.html">Projects</a>
+          <a href="products.html">Products</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <p class="contact-line"><img src="assets/icon-location.svg" alt="" /><span>P.O. Box 27134, San Francisco, CA 94127</span></p>
+          <a class="contact-line" href="mailto:info@seaqr.org"><img src="assets/icon-email.svg" alt="" /><span>info@seaqr.org</span></a>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><img src="assets/icon-facebook.svg" alt="Facebook" /></a>
+            <a href="#" aria-label="Instagram"><img src="assets/icon-instagram.svg" alt="Instagram" /></a>
+            <a href="#" aria-label="LinkedIn"><img src="assets/icon-linkedin-3.svg" alt="LinkedIn" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2017-2025 SEAQR. All rights reserved.</span>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -9,7 +9,10 @@
 <body>
   <header class="site-header">
     <div class="nav-inner">
-      <a class="brand" href="index.html"><img src="assets/logo-nav.png" alt="SEAQR" /></a>
+      <a class="brand" href="index.html" aria-label="SEAQR home">
+        <img src="assets/logo-nav.png" alt="" />
+        <span class="brand-name">SEAQR<span class="brand-dot">.</span></span>
+      </a>
       <button class="menu-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">☰</button>
       <nav class="nav-links">
         <a href="index.html">Home</a>
@@ -24,7 +27,7 @@
   <!-- Hero -->
   <section class="team-hero">
     <div class="container">
-      <h1>The Minds Behind the Mission</h1>
+      <h1>Our Team</h1>
       <p>Meet the innovators, engineers, and thinkers shaping the future of data and technology.</p>
     </div>
   </section>
@@ -36,9 +39,9 @@
         <div class="team-featured-copy">
           <div class="team-featured-head">
             <h2 id="team-name">Andriy Fedorenko</h2>
-            <p id="team-role">CEO,&nbsp;Computer Science &amp; Biophysics</p>
+            <p id="team-role">CEO, Founder</p>
           </div>
-          <p id="team-bio">I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.</p>
+          <p id="team-bio">I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking and delivering end-to-end data-driven products in industry.</p>
         </div>
         <div class="team-featured-photo">
           <img id="team-photo" src="assets/team-1.png" alt="Andriy Fedorenko" />
@@ -61,7 +64,7 @@
       <h2>Advisory board</h2>
       <div class="advisory-grid">
         <article class="advisory-card">
-          <div class="advisory-photo"><img src="assets/advisory-1.png" alt="Dr. Tim Gallaudet" /></div>
+          <div class="advisory-photo"><img class="is-inset" src="assets/advisory-1.png" alt="Dr. Tim Gallaudet" /></div>
           <div class="advisory-copy">
             <h3>Dr. Tim Gallaudet</h3>
             <p>
@@ -72,24 +75,17 @@
           </div>
         </article>
         <article class="advisory-card">
-          <div class="advisory-photo"><img src="assets/advisory-2.png" alt="Dr. Garry Nolan" /></div>
-          <div class="advisory-copy">
-            <h3>Dr. Garry Nolan</h3>
-            <p>Rachford and Carlota A. Harris Professor at Stanford University School of Medicine</p>
-          </div>
-        </article>
-        <article class="advisory-card">
-          <div class="advisory-photo"><img src="assets/advisory-3.png" alt="Joel Jewitt" /></div>
+          <div class="advisory-photo"><img class="is-inset" src="assets/advisory-3.png" alt="Joel Jewitt" /></div>
           <div class="advisory-copy">
             <h3>Joel Jewitt</h3>
             <p>MSc Co-founder and SVP Strategic Operations at LiveRamp - NYSE:RAMP</p>
           </div>
         </article>
         <article class="advisory-card">
-          <div class="advisory-photo"><img src="assets/advisory-4.png" alt="Former Industry Manager" /></div>
+          <div class="advisory-photo"><img src="assets/advisory-maura.png" alt="Maura Mîndrilă" /></div>
           <div class="advisory-copy">
-            <h3>Former Industry Manager</h3>
-            <p>Partnerships and Sales Leader, Global Marketing Solutions at Meta</p>
+            <h3>Maura Mîndrilă</h3>
+            <p>CEO of AEMO Quantum, Strategy Consultant · Keynote Speaker</p>
           </div>
         </article>
       </div>
@@ -100,9 +96,10 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <img src="assets/logo-footer.png" alt="SEAQR" />
-          <h3>SEAQR is a registered 501(c)(3) non-profit organization</h3>
-          <p>All donations are tax deductible. Federal Tax ID: 83-0784739</p>
+          <div class="footer-brand-row">
+            <img src="assets/logo-footer.png" alt="SEAQR" />
+            <h3>SEAQR</h3>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Navigation</h4>
@@ -134,8 +131,8 @@
     const TEAM = [
       {
         name: "Andriy Fedorenko",
-        role: "CEO,\u00a0Computer Science & Biophysics",
-        bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.",
+        role: "CEO, Founder",
+        bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking and delivering end-to-end data-driven products in industry.",
         photo: "assets/team-1.png",
         avatarBg: "#6e2323",
         desaturate: false
@@ -143,10 +140,11 @@
       {
         name: "Roman Maksymiuk",
         role: "Data Scientist",
-        bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.",
+        bio: "I’m a Machine Learning Engineer building end-to-end computer vision for maritime object detection, from video ingestion and dataset curation through fine-tuning and evaluating YOLO models on Google Cloud. I also work in hardware validation, and previously trained machine learning models for protein–ligand docking at UCSF.",
         photo: "assets/team-2.png",
         avatarBg: "#6e2323",
-        desaturate: false
+        desaturate: false,
+        zoom: 1.22
       },
       {
         name: "Mger Babayan",
@@ -154,7 +152,8 @@
         bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.",
         photo: "assets/team-3.png",
         avatarBg: "#6e2323",
-        desaturate: false
+        desaturate: false,
+        zoom: 1.6
       },
       {
         name: "Andrii Krutchenko",
@@ -162,7 +161,8 @@
         bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.",
         photo: "assets/team-4.png",
         avatarBg: "#6e2323",
-        desaturate: false
+        desaturate: false,
+        zoom: 1.22
       },
       {
         name: "Kaustav Tamuly",
@@ -173,18 +173,35 @@
         desaturate: false
       },
       {
-        name: "Fatima Baig",
-        role: "Web Developer, UI/UX Designer, Adobe Illustrator, Automation (n8n, Make)",
-        bio: "I build and design modern websites with a strong focus on UI/UX, using tools like WordPress, Figma, and Adobe Illustrator to create clean, user-friendly visuals. Alongside design, I create smart automations using n8n and Make to streamline workflows, connect apps, and save time by turning manual tasks into efficient systems.",
-        photo: "assets/team-6.png",
-        avatarBg: "#000000",
-        desaturate: true
+        name: "James Nugent, PhD.",
+        role: "Senior Software Engineer, Autonomous Marine Vehicles, UUV/AUV",
+        bio: "",
+        photo: "assets/team-james.png",
+        avatarBg: "#6e2323",
+        desaturate: false
       },
       {
-        name: "Hamid Reza",
-        role: "Radnezhad, MSc, Mechanical Engineer",
+        name: "Hamid Radnezhad",
+        role: "MSc, Mechanical Engineer",
         bio: "I’m a Data Scientist and technical leader with experience across academic research and product development, leading machine learning for aerial object detection and tracking at Harvard’s Galileo Project and delivering end-to-end data-driven products in industry.",
         photo: "assets/team-7.png",
+        avatarBg: "#6e2323",
+        desaturate: false,
+        zoom: 1.22
+      },
+      {
+        name: "Fatima Begin",
+        role: "Web Developer, UI/UX Designer, Adobe Illustrator, Automation (n8n, Make)",
+        bio: "I build and design modern websites with a strong focus on UI/UX, using tools like WordPress, Figma, and Adobe Illustrator to create clean, user-friendly visuals. Alongside design, I create smart automations using n8n and Make to streamline workflows, connect apps, and save time by turning manual tasks into efficient systems.",
+        photo: "assets/team-fatima.png",
+        avatarBg: "#6e2323",
+        desaturate: false
+      },
+      {
+        name: "Mykhaylo Krutchenko",
+        role: "Senior Software Developer",
+        bio: "I’m a Software Engineer with a background in big data, distributed systems, and machine learning infrastructure. I have built large-scale data and monetization systems at Meta, Amazon, Adobe, Walmart, and Yahoo, and at SEAQR I train real-time AI for maritime surveillance.",
+        photo: "assets/team-mykhaylo.png",
         avatarBg: "#6e2323",
         desaturate: false
       }
@@ -217,10 +234,14 @@
       const m = TEAM[active];
       nameEl.textContent = m.name;
       roleEl.textContent = m.role;
-      bioEl.textContent = m.bio;
+      bioEl.textContent = m.bio || "";
+      bioEl.hidden = !m.bio;
       photoEl.src = m.photo;
       photoEl.alt = m.name;
       photoEl.classList.toggle("is-luma", !!m.desaturate);
+      photoEl.classList.toggle("is-inset", !!m.zoom);
+      if (m.zoom) photoEl.style.setProperty("--team-zoom", m.zoom);
+      else photoEl.style.removeProperty("--team-zoom");
       photoEl.parentElement.classList.toggle("is-luma", !!m.desaturate);
       renderAvatars();
     }
