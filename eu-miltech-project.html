@@ -1,0 +1,86 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#091b26"><meta name="description" content="SEAQR optical-flow and moving-point tracking work for EU miltech projects, with recorded detection examples."><title>AI and Software for Miltech Projects in the EU — SEAQR</title><link rel="icon" href="IBY_11.png"><link rel="stylesheet" href="homepage.css"><link rel="stylesheet" href="site.css"><link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="applications.css"><link rel="stylesheet" href="mission.css"><link rel="stylesheet" href="vision.css?v=20261115-deck"><script src="demo-catalog.js" defer></script><script src="site.js?v=20261115-deck" defer></script><script src="motion.js" defer></script><script src="vision.js" defer></script><link rel="stylesheet" href="eu-miltech-project.css?v=20261125"></head><body class="interior vision-interior"><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><a class="brand" href="index.html" aria-label="SEAQR home"><span class="brand-mark" aria-hidden="true"></span><span>SEAQR<span class="brand-dot">.</span></span></a><button class="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button><nav id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="teams.html">Team</a><a href="news.html">News</a><a href="products.html">Products</a><a href="projects.html" aria-current="page">Projects</a><a class="nav-contact" href="contact.html">Contact us <span aria-hidden="true">↗</span></a></nav></header><main id="main" class="miltech-project"><article class="story-page">
+    <div class="story-intro">
+    <div class="story-hero">
+      <div class="story-hero-media">
+        <img src="assets/eu-miltech/annotated_05.jpg" alt="Optical-flow feature tracking on a single camera unit" />
+      </div>
+      <div class="story-hero-copy">
+        <span class="story-badge">Active project</span>
+        <p class="story-meta">With our European partner · EU</p>
+        <h1>AI and Software for Miltech Projects in the EU</h1>
+        <p class="story-lead">
+        Together with our
+        <strong>European partner</strong>,
+        SEAQR developed
+        <strong>optical-flow software for a mesh of single-camera units</strong>
+        — edge detection that finds moving objects from motion alone, so each node can run independently and feed a shared sensor network.
+      </p><a class="button orange-button" href="#detection-examples">Watch detection examples</a>
+      </div>
+    </div>
+
+    <div class="story-body">
+      <h2>What we built</h2>
+      <p>
+        The collaboration focused on software for a network of single optical units: each camera runs onboard optical-flow analysis, turns motion into detections, and stores results for the mesh. The goal was not a lab-only demo — it was production-minded performance on Jetson-class edge hardware, with methods that stay fast enough for continuous sky and maritime observation.
+      </p>
+      <p>
+        We implemented and benchmarked several optical-flow paths (hardware nvOF, VPI OFA, Farneback, and sparse PyrLK) and measured end-to-end latency, throughput, and detection quality on live high-resolution camera streams. Flow magnitude and related post-processing convert motion fields into object candidates for the partner’s unit-level pipeline.
+      </p>
+
+      <h2>Results</h2>
+      <p>
+        We evaluated several motion detection and optical flow techniques to enable the detection and tracking of distant objects as small as 1–2 pixels in an image. We benchmarked hardware-accelerated and software-based methods to balance detection sensitivity, processing speed, and computational efficiency. The results helped us optimize our onboard processing pipeline for real-time monitoring across distributed sensor networks.
+      </p>
+
+      <h2 id="detection-examples">Detection examples</h2>
+      <p>Selected recordings from our moving-point tracking work, followed by stills from the optical-flow runs. Use the player’s full-screen control to inspect the small image features.</p>
+      <div class="project-video-grid detection-video-grid"><figure class="project-video-card"><video controls playsinline preload="none" poster="assets/demos/eu-miltech/kalman-sky-tracking.webp" aria-label="Experimental sky tracking" aria-describedby="clip-kalman-sky-tracking"><source src="assets/demos/eu-miltech/kalman-sky-tracking.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/demos/eu-miltech/kalman-sky-tracking.mp4">Open experimental sky tracking</a>.</video><figcaption id="clip-kalman-sky-tracking"><span class="project-clip-meta">22 s · Recorded research</span><strong>Experimental sky tracking</strong><p>A continuous wide-field excerpt from the recorded Kalman tracking experiment. Green circles show current measured tracks.</p><span class="project-clip-interval">5:30–5:52</span></figcaption></figure><figure class="project-video-card"><video controls playsinline preload="none" poster="assets/hero/airspace-observation.webp" aria-label="Homepage tracking example" aria-describedby="clip-airspace-observation"><source src="assets/hero/airspace-observation.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/hero/airspace-observation.mp4">Open homepage tracking example</a>.</video><figcaption id="clip-airspace-observation"><span class="project-clip-meta">14 s · Tracking detail</span><strong>Homepage tracking example</strong><p>The same recorded point-tracking detail shown on our homepage, with playback controls for a closer look.</p><span class="project-clip-interval">Homepage film</span></figcaption></figure><figure class="project-video-card"><video controls playsinline preload="none" poster="assets/demos/eu-miltech/daylight-display8-tracking.webp" aria-label="Daylight point tracking" aria-describedby="clip-daylight-display8-tracking"><source src="assets/demos/eu-miltech/daylight-display8-tracking.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/demos/eu-miltech/daylight-display8-tracking.mp4">Open daylight point tracking</a>.</video><figcaption id="clip-daylight-display8-tracking"><span class="project-clip-meta">12 s · Daylight recording</span><strong>Daylight point tracking</strong><p>A full-camera daylight view with measured tracks and predicted positions from the saved baseline output.</p><span class="project-clip-interval">0:10–0:22</span></figcaption></figure><figure class="project-video-card"><video controls playsinline preload="none" poster="assets/demos/eu-miltech/low-light-display8-tracking.webp" aria-label="Point tracking in lower light" aria-describedby="clip-low-light-display8-tracking"><source src="assets/demos/eu-miltech/low-light-display8-tracking.mp4" type="video/mp4">Your browser does not support embedded video. <a href="assets/demos/eu-miltech/low-light-display8-tracking.mp4">Open point tracking in lower light</a>.</video><figcaption id="clip-low-light-display8-tracking"><span class="project-clip-meta">9 s · Lower-light recording</span><strong>Point tracking in lower light</strong><p>Recorded tracking output across a darker, clouded scene, retaining the original measurements and predictions.</p><span class="project-clip-interval">0:06–0:15</span></figcaption></figure></div><p class="project-recording-note"><strong>Reading the overlays.</strong> Green circles indicate measured tracks; amber squares indicate predicted positions where shown. Physical object identities are unverified. These selected recordings illustrate development output, not measured identification accuracy or live processing speed.</p><h3 class="project-subheading">Optical-flow stills</h3><div class="project-video-grid project-video-grid-3">
+        <figure class="project-result-card">
+          <img src="assets/eu-miltech/annotated_05.jpg" alt="Annotated optical-flow tracking on a camera unit" />
+          <figcaption><strong>Feature tracking</strong>Single-camera unit frame with optical-flow features marked for mesh-node processing.</figcaption>
+        </figure>
+        <figure class="project-result-card">
+          <img src="assets/eu-miltech/detections_05.jpg" alt="Detection overlay with frame and detection count" />
+          <figcaption><strong>Detection overlay</strong>Motion-derived detections from the edge pipeline (frame count and detection count on-frame).</figcaption>
+        </figure>
+        <figure class="project-result-card">
+          <img src="assets/eu-miltech/flow_05.jpg" alt="Optical flow arrows visualization" />
+          <figcaption><strong>Flow field</strong>Optical-flow arrows used to derive movers for each camera node.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Field video — optical-flow detections</h2>
+      <p>Short clips from the detection runs: annotated output and flow-arrow debug from the European partner’s single-camera units.</p>
+      <div class="project-video-grid project-video-grid-3">
+        <figure class="project-video-card">
+          <video controls playsinline preload="metadata" poster="assets/eu-miltech/annotated_05.jpg">
+            <source src="assets/eu-miltech/detection_annotated_05.mp4" type="video/mp4" />
+          </video>
+          <figcaption><strong>Annotated stream</strong>Optical-flow pipeline marking movers on a single-camera unit.</figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="metadata" poster="assets/eu-miltech/jetson_annot_02.jpg">
+            <source src="assets/eu-miltech/jetson_annotated_02.mp4" type="video/mp4" />
+          </video>
+          <figcaption><strong>Hardware flow path</strong>Detection output from the high-throughput nvOF edge path.</figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="metadata" poster="assets/eu-miltech/flow_01.jpg">
+            <source src="assets/eu-miltech/flow_arrows_01.mp4" type="video/mp4" />
+          </video>
+          <figcaption><strong>Flow arrows</strong>Motion field visualization feeding the detection step.</figcaption>
+        </figure>
+      </div>
+
+      <h2>Delivery themes</h2>
+      <ul class="story-points">
+        <li><strong>Mesh of single-camera units</strong> — each node runs independently; results feed the partner network.</li>
+        <li><strong>Optical-flow software stack</strong> — hardware and software flow engines benchmarked for edge deployment.</li>
+        <li><strong>European partner collaboration</strong> — joint engineering for miltech observation programs in the EU.</li>
+      </ul>
+
+      <a class="story-back" href="projects.html">Back to projects</a>
+    </div>
+  </div>
+
+</article><section class="closing-cta"><div class="wrap"><div><p class="eyebrow">Recorded demonstrations</p><h2>Explore the wider picture.</h2><p>See more examples from our aerial, marine, and small-object perception work.</p></div><a class="button orange-button" href="demonstrations.html">View demonstrations</a></div></section></main><footer class="site-footer"><div class="wrap"><div class="footer-top"><a class="brand" href="index.html" aria-label="SEAQR home"><span class="brand-mark" aria-hidden="true"></span><span>SEAQR<span class="brand-dot">.</span></span></a><p>Monitor. Measure. Discover.</p><a href="#main" class="back-top">Back to top <span aria-hidden="true">↑</span></a></div><div class="v4-footer-grid"><div class="v4-footer-company"><span class="mono">SEAQR</span><p>Sensing systems for defense, infrastructure, and scientific discovery. We develop hardware, onboard AI, and software for observation across air, land, and sea.</p><a href="contact.html?interest=Research%20collaboration">Join our project <span aria-hidden="true">↗</span></a><a href="contact.html?interest=Partnership">Partner with us <span aria-hidden="true">↗</span></a></div><nav aria-label="Footer navigation"><span class="mono">Navigation</span><a href="index.html">Home</a><a href="teams.html">Team</a><a href="news.html">News & notes</a><a href="products.html">Products</a><a href="projects.html">Projects</a><a href="demonstrations.html">Demonstrations</a><a href="platform.html">Technology</a></nav><div class="v4-footer-contact"><span class="mono">Contact</span><address>P.O. Box 27134<br>San Francisco, CA 94127</address><a href="mailto:info@seaqr.org">info@seaqr.org</a><a href="contact.html">Discuss a system <span aria-hidden="true">↗</span></a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> SEAQR. All rights reserved.</span><span class="mono">AIR / LAND / SEA</span><button class="motion-switch" type="button" aria-pressed="true">Motion on</button><a href="privacy.html">Privacy</a></div></div></footer><dialog class="video-dialog" id="video-dialog" aria-labelledby="video-dialog-title"><button class="dialog-close" aria-label="Close demonstration">Close <span aria-hidden="true">×</span></button><div class="dialog-player"><video controls playsinline preload="metadata" aria-label="Recorded detection demonstration"></video></div><div class="dialog-info"><p class="eyebrow" id="video-dialog-category"></p><h2 id="video-dialog-title"></h2><p id="video-dialog-description"></p><p id="video-dialog-note" class="video-context"></p><a class="text-link light-link" href="contact.html">Discuss your application <span aria-hidden="true">↗</span></a></div></dialog></body></html>

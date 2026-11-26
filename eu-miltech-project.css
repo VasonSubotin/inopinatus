@@ -1,0 +1,42 @@
+/* Project-specific presentation; shared navigation and footer retain the redesign. */
+.miltech-project .story-page{max-width:1320px;margin:auto;padding:72px 40px 80px}
+.miltech-project .story-hero{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center;margin-bottom:76px}
+.miltech-project .story-hero-media{background:var(--navy)}
+.miltech-project .story-hero-media img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+.miltech-project .story-badge{display:inline-block;padding:8px 12px;border:1px solid #a9bbb1;font-size:14px;color:#315749;margin-bottom:18px}
+.miltech-project .story-meta{font-size:14px;color:var(--muted);margin-bottom:18px}
+.miltech-project h1{font-size:clamp(36px,3.7vw,58px);letter-spacing:-2px;line-height:1.08;font-weight:500}
+.miltech-project .story-lead{font-size:18px;line-height:1.65;color:var(--muted);margin-top:26px}
+.miltech-project .story-lead strong{font-weight:500;color:var(--ink)}
+.miltech-project .story-hero .button{margin-top:28px}
+.miltech-project .story-body>h2{font-size:clamp(30px,3vw,42px);letter-spacing:-1px;line-height:1.15;margin:52px 0 22px;scroll-margin-top:30px}
+.miltech-project .story-body>p{max-width:850px;font-size:17px;line-height:1.75;color:var(--muted);margin:0 0 20px}
+.miltech-project .project-video-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:28px 0 36px}
+.miltech-project .detection-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:32px}
+.miltech-project figure{margin:0;min-width:0;background:#e9ece6;border:1px solid var(--line)}
+.miltech-project figure>video,.miltech-project figure>img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;background:#091b26}
+.miltech-project figure>video:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.miltech-project figcaption{padding:22px;font-size:16px;line-height:1.6;color:var(--muted)}
+.miltech-project figcaption>strong{display:block;font-weight:500;font-size:23px;line-height:1.25;color:var(--ink);margin-bottom:12px}
+.miltech-project figcaption p{font-size:16px;line-height:1.6;margin:0}
+.miltech-project .project-clip-meta{display:block;font-family:var(--mono);font-size:14px;color:#3f595e;margin-bottom:14px}
+.miltech-project .project-clip-interval{display:inline-block;font-size:14px;border-top:1px solid #c2cbc5;margin-top:20px;padding-top:10px}
+.miltech-project .story-body>.project-recording-note{max-width:none;font-size:15px;border-left:2px solid var(--orange);padding:8px 0 8px 22px;margin:32px 0 44px}
+.miltech-project .project-subheading{font-size:25px;font-weight:500;margin-top:40px}
+.miltech-project .story-points{margin:20px 0 40px;padding-left:24px;max-width:850px;color:var(--muted);font-size:17px;line-height:1.75}
+.miltech-project .story-points li{margin-bottom:12px}
+.miltech-project .story-back{display:inline-block;border-bottom:1px solid var(--orange);padding-bottom:6px;font-size:16px}
+@media(max-width:850px){
+  .miltech-project .story-page{padding:44px 24px 56px}
+  .miltech-project .story-hero{grid-template-columns:1fr;gap:30px;margin-bottom:50px}
+  .miltech-project .story-hero-media{order:2}
+  .miltech-project .project-video-grid{grid-template-columns:1fr}
+  .miltech-project .detection-video-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .miltech-project figcaption{padding:18px}
+}
+@media(max-width:600px){
+  .miltech-project .detection-video-grid{grid-template-columns:1fr;gap:24px}
+  .miltech-project h1{letter-spacing:-1px}
+  .miltech-project .story-lead{font-size:17px}
+  .miltech-project .story-body>h2{margin-top:40px}
+}
