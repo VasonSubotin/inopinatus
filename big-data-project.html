@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Big Data for Anomaly Identification — SEAQR</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="detection-examples.css?v=20261127" />
 </head>
 <body>
   <header class="site-header">
@@ -50,6 +51,77 @@
       <p>
         Each track is assigned a unique ID, confidence score, and estimated speed in pixels per second. The collected data forms a structured archive for further scientific analysis, anomaly identification, and AI model development.
       </p>
+
+      <h2 id="detection-examples">Bird and sky observation</h2>
+      <p>Recorded observation examples from our collaboration with the Ukrainian UAP research team. The close-ups make moving features easier to inspect; each links to the wider recording.</p>
+      <div class="project-video-grid detection-video-grid">
+        <figure class="project-video-card">
+          <video controls playsinline preload="none" poster="assets/demos/big-data/single-object-closeup.webp" aria-label="Following a moving silhouette" aria-describedby="caption-single-object-closeup">
+            <source src="assets/demos/big-data/single-object-closeup.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="assets/demos/big-data/single-object-closeup.mp4">Open the recording</a>.
+          </video>
+          <figcaption id="caption-single-object-closeup">
+            <span class="project-clip-meta">3.5 s · Close-up</span>
+            <strong>Following a moving silhouette</strong>
+            <p>A compact silhouette crosses the clouds while its recorded track follows. Brief measurement gaps remain visible.</p>
+            <span class="project-clip-interval">Close-up from the 5:30–5:52 recording</span>
+            <a class="project-context-link" href="assets/demos/big-data/kalman-sky-tracking-full.mp4" target="_blank" rel="noopener noreferrer">View the full scene<span class="visually-hidden">: Following a moving silhouette</span></a>
+          </figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="none" poster="assets/demos/big-data/daylight-tracking-closeup.webp" aria-label="Daylight sky observation" aria-describedby="caption-daylight-tracking-closeup">
+            <source src="assets/demos/big-data/daylight-tracking-closeup.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="assets/demos/big-data/daylight-tracking-closeup.mp4">Open the recording</a>.
+          </video>
+          <figcaption id="caption-daylight-tracking-closeup">
+            <span class="project-clip-meta">12 s · Close-up</span>
+            <strong>Daylight sky observation</strong>
+            <p>A closer view of a moving image feature and the measurements recorded along its path.</p>
+            <span class="project-clip-interval">Original excerpt: 0:10–0:22</span>
+            <a class="project-context-link" href="assets/demos/big-data/daylight-tracking-full.mp4" target="_blank" rel="noopener noreferrer">View the full scene<span class="visually-hidden">: Daylight sky observation</span></a>
+          </figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="none" poster="assets/demos/big-data/lower-light-closeup.webp" aria-label="Tracking across darker clouds" aria-describedby="caption-lower-light-closeup">
+            <source src="assets/demos/big-data/lower-light-closeup.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="assets/demos/big-data/lower-light-closeup.mp4">Open the recording</a>.
+          </video>
+          <figcaption id="caption-lower-light-closeup">
+            <span class="project-clip-meta">3 s · Close-up</span>
+            <strong>Tracking across darker clouds</strong>
+            <p>A short detail from the darker recording makes the moving feature and its tracking markers easier to inspect.</p>
+            <span class="project-clip-interval">Close-up from the 0:06–0:15 recording</span>
+            <a class="project-context-link" href="assets/demos/big-data/lower-light-tracking-full.mp4" target="_blank" rel="noopener noreferrer">View the full scene<span class="visually-hidden">: Tracking across darker clouds</span></a>
+          </figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="none" poster="assets/demos/big-data/group-observation-closeup.webp" aria-label="Several objects in one view" aria-describedby="caption-group-observation-closeup">
+            <source src="assets/demos/big-data/group-observation-closeup.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="assets/demos/big-data/group-observation-closeup.mp4">Open the recording</a>.
+          </video>
+          <figcaption id="caption-group-observation-closeup">
+            <span class="project-clip-meta">2 s · Close-up</span>
+            <strong>Several objects in one view</strong>
+            <p>Multiple birdlike silhouettes move across the image. Recorded markers follow several of them; some remain unmarked.</p>
+            <span class="project-clip-interval">Full-scene interval: 16:30–16:42</span>
+            <a class="project-context-link" href="assets/demos/big-data/group-observation-full.mp4" target="_blank" rel="noopener noreferrer">View the full scene<span class="visually-hidden">: Several objects in one view</span></a>
+          </figcaption>
+        </figure>
+        <figure class="project-video-card">
+          <video controls playsinline preload="none" poster="assets/demos/big-data/cloud-crossing-closeup.webp" aria-label="Crossing paths in the cloud field" aria-describedby="caption-cloud-crossing-closeup">
+            <source src="assets/demos/big-data/cloud-crossing-closeup.mp4" type="video/mp4" />
+            Your browser does not support embedded video. <a href="assets/demos/big-data/cloud-crossing-closeup.mp4">Open the recording</a>.
+          </video>
+          <figcaption id="caption-cloud-crossing-closeup">
+            <span class="project-clip-meta">2.9 s · Close-up</span>
+            <strong>Crossing paths in the cloud field</strong>
+            <p>A separate observation sequence shows compact moving silhouettes and their recorded measurements. Labels can overlap as the paths get close.</p>
+            <span class="project-clip-interval">Source interval: 15:11.3–15:14.2</span>
+            <a class="project-context-link" href="assets/demos/big-data/cloud-crossing-full.mp4" target="_blank" rel="noopener noreferrer">View the full scene<span class="visually-hidden">: Crossing paths in the cloud field</span></a>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="project-recording-note"><strong>Reading the overlays.</strong> Green circles indicate current measurements; amber squares indicate predicted positions. The original tracking behaviour, including gaps and overlapping labels, is retained. These selected recordings illustrate observation and tracking; they are not an independent accuracy assessment.</p>
 
       <h2>Field Results — Multi-Object Sky Tracking</h2>
       <p>Live footage from the deployment demonstrates simultaneous tracking of objects with different speeds and headings, continuous tracking of high-interest objects, and classification of dense aerial traffic.</p>
