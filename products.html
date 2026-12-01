@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products — SEAQR</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="product-page.css" />
 </head>
-<body class="product-anduril">
+<body>
   <header class="site-header">
     <div class="nav-inner">
       <a class="brand" href="index.html" aria-label="SEAQR home">
@@ -23,126 +24,450 @@
     </div>
   </header>
 
-  <main class="anduril-main">
-    <section class="anduril-hero">
-      <div class="anduril-wrap">
-        <h1>Products</h1>
-        <div class="anduril-hero-row">
-          <p class="anduril-kicker">[Systems]</p>
-          <p class="anduril-statement">Sensing systems for detection, tracking, and a shared operational picture. Three products, each sold as a complete system.</p>
-        </div>
-        <figure class="anduril-hero-media">
-          <img src="assets/tier1.png" alt="SEAQR boxed optical system on a tripod" />
-        </figure>
+  <!-- HERO -->
+  <section class="pp-hero" data-screen-label="Hero">
+    <div class="pp-hero-bg" aria-hidden="true"></div>
+    <div class="pp-wrap">
+      <div class="pp-hero-copy">
+        <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Products / SEAQR Systems</p>
+        <h1>One sensing platform.<br />Four ways to deploy it<span class="o">.</span></h1>
+        <p class="pp-hero-desc">Start with a single sealed unit. Add a multi-pod video unit with acoustic sensing, then radar, then a partner's interceptors. Every tier is sold as a complete system, with installation, training and site integration included.</p>
       </div>
-    </section>
+      <div class="pp-tier-strip four">
+        <a href="#tier-0">
+          <span class="pp-mono">Tier 0</span>
+          <strong>Single sealed unit</strong><span class="arr">↘</span>
+          <em>Model One</em>
+        </a>
+        <a href="#tier-1">
+          <span class="pp-mono">Tier 1</span>
+          <strong>Multi-pod + acoustic</strong><span class="arr">↘</span>
+          <em>Model Three · Acoustic Sensor</em>
+        </a>
+        <a href="#tier-2">
+          <span class="pp-mono">Tier 2</span>
+          <strong>+ Radar</strong><span class="arr">↘</span>
+          <em>Passive + close-in active radar</em>
+        </a>
+        <a href="#tier-3">
+          <span class="pp-mono">Tier 3</span>
+          <strong>+ Interceptor</strong><span class="arr">↘</span>
+          <em>Tracks handed to partner</em>
+        </a>
+      </div>
+    </div>
+  </section>
 
-    <section class="anduril-capabilities" id="capabilities">
-      <div class="anduril-wrap">
-        <h2>Capabilities</h2>
-        <div class="anduril-tabs" role="tablist">
-          <button type="button" role="tab" id="tab-0" aria-selected="true" aria-controls="panel-0">Boxed optical system</button>
-          <button type="button" role="tab" id="tab-1" aria-selected="false" aria-controls="panel-1">Connected site picture</button>
-          <button type="button" role="tab" id="tab-2" aria-selected="false" aria-controls="panel-2">Detect, track, and hand off</button>
+  <!-- STICKY SUBNAV -->
+  <div class="pp-subnav">
+    <div class="pp-wrap">
+      <nav aria-label="Product tiers">
+        <a href="#overview" data-spy="overview"><span class="pp-mono">00</span><span class="lbl">Overview</span></a>
+        <a href="#tier-0" data-spy="tier-0"><span class="pp-mono">T0</span><span class="lbl">Model One</span></a>
+        <a href="#tier-1" data-spy="tier-1"><span class="pp-mono">T1</span><span class="lbl">Multi-pod</span></a>
+        <a href="#tier-2" data-spy="tier-2"><span class="pp-mono">T2</span><span class="lbl">Radar</span></a>
+        <a href="#tier-3" data-spy="tier-3"><span class="pp-mono">T3</span><span class="lbl">Interceptor</span></a>
+        <a href="#compare" data-spy="compare"><span class="pp-mono">≡</span><span class="lbl">Compare</span></a>
+      </nav>
+      <a class="pp-cta" href="mailto:info@seaqr.org">Scope a system <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section class="pp-overview" id="overview" data-screen-label="Overview">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> The system ladder</p>
+      <h2 class="pp-h2">Start with one unit.<br />Grow into a defended site<span class="o">.</span></h2>
+      <p class="pp-lead">Each tier keeps everything from the tier below and adds one layer. The AI Fusion Engine, the track format and the operator picture stay the same throughout.</p>
+
+      <div class="pp-ladder four">
+        <a class="pp-rung" href="#tier-0">
+          <div class="pp-rung-media top"><img src="assets/tier1.png" alt="Model One on a tripod" /></div>
+          <p class="pp-mono"><span>Tier 0</span><b>01</b></p>
+          <h3>Single sealed unit</h3>
+          <p>A multi-modal aerial perception unit in one sealed box, with thermal and optical cameras, edge AI and ADS-B.</p>
+          <div class="pp-adds"><span>Model One</span></div>
+          <span class="pp-rung-link">Explore <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="pp-rung" href="#tier-1">
+          <div class="pp-rung-media"><img src="assets/hw_tier2.png" alt="Model Three and the Acoustic Sensor" /></div>
+          <p class="pp-mono"><span>Tier 1</span><b>02</b></p>
+          <h3>Multi-pod + acoustic</h3>
+          <p>Model Three's multi-pod thermal and optical array, paired with passive acoustic bearing for electric drones and FPV.</p>
+          <div class="pp-adds"><span class="new">+ Multi-pod video</span><span class="new">+ Acoustic</span></div>
+          <span class="pp-rung-link">Explore <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="pp-rung" href="#tier-2">
+          <div class="pp-rung-media"><img src="assets/Three-Device Sensor Suite.png" alt="Video, acoustic and radar devices" /></div>
+          <p class="pp-mono"><span>Tier 2</span><b>03</b></p>
+          <h3>Multi-pod + acoustic + radar</h3>
+          <p>Partner radar adds long-range passive detection and a close-in 3D track. The mesh fuses all three into one track per target.</p>
+          <div class="pp-adds"><span>Tier 1</span><span class="new">+ Radar</span></div>
+          <span class="pp-rung-link">Explore <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="pp-rung" href="#tier-3">
+          <div class="pp-rung-media"><img src="assets/sensormesh.png" alt="Sensing mesh with partner interceptors" /></div>
+          <p class="pp-mono"><span>Tier 3</span><b>04</b></p>
+          <h3>… + interceptor</h3>
+          <p>The full Tier 2 picture, handed to a partner's interceptors at a defended site.</p>
+          <div class="pp-adds"><span>Tier 2</span><span class="new">+ Interceptor</span></div>
+          <span class="pp-rung-link">Explore <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIER 0 — MODEL ONE -->
+  <section class="pp-tier pp-t0" id="tier-0" data-screen-label="Tier 0 Model One">
+    <div class="pp-wrap">
+      <div class="pp-tier-head">
+        <div>
+          <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 0 · SEAQR™ SensorKit — Model One</p>
+          <h2 class="pp-h2">A multi-modal aerial perception unit, in one sealed box<span class="o">.</span></h2>
+          <p class="pp-subtitle">Fielded hardware configuration, built and field-ready.</p>
+          <p class="pp-lead">Edge-AI compute, a radiometric thermal camera, dual optical cameras, IMU, GPS and ADS-B sit behind AR-coated windows in one enclosure. The SEAQR AI Fusion Engine runs onboard to detect, track and identify above-surface targets by day, by night and in poor visibility.</p>
         </div>
-        <div class="anduril-panel is-active" id="panel-0" role="tabpanel" aria-labelledby="tab-0">
-          <p class="anduril-count">01 / 03</p>
-          <div>
-            <p class="anduril-panel-title">Boxed optical system</p>
-            <p>One sealed unit for a focused watch. Thermal and optical cameras, edge AI, and navigation run inside the enclosure, on a vehicle, UAV, or tripod.</p>
+        <div class="pp-tier-num" aria-hidden="true">00</div>
+      </div>
+
+      <div class="pp-m1">
+        <div class="pp-m1-stage">
+          <div class="pp-crop">
+            <div class="pp-cad-img" style="width:190%;left:-42%;top:20px">
+              <img src="assets/tier1.png" alt="Model One field unit on a tripod" />
+              <button class="pp-hot" data-k="1" style="left:74%;top:20%" aria-label="Cooling radiator">1</button>
+              <button class="pp-hot" data-k="2" style="left:64%;top:25%" aria-label="Jetson AGX Orin">2</button>
+              <button class="pp-hot" data-k="3" style="left:31%;top:20%" aria-label="FLIR Boson+">3</button>
+              <button class="pp-hot" data-k="4" style="left:41%;top:20%" aria-label="ZWO optical cameras">4</button>
+              <button class="pp-hot" data-k="5" style="left:50%;top:12.8%" aria-label="IMU, GPS and ADS-B">5</button>
+              <button class="pp-hot" data-k="6" style="left:51%;top:20%" aria-label="AR-coated windows">6</button>
+            </div>
           </div>
-          <p class="anduril-index" aria-hidden="true">1</p>
+          <p class="pp-cad-caption pp-mono">Model One · indicative callouts</p>
         </div>
-        <div class="anduril-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" hidden>
-          <p class="anduril-count">02 / 03</p>
-          <div>
-            <p class="anduril-panel-title">Connected site picture</p>
-            <p>One site system of three devices. Video, acoustic, and radar each cover a different gap, and the mesh turns their detections into one track.</p>
+        <aside class="pp-cad-legend">
+          <p class="pp-mono">Inside the enclosure</p>
+          <ol>
+            <li data-k="1"><i>01</i><div><b>Heat-pipe cooling radiator</b><small>Four copper heat pipes carry Jetson heat to an external, fan-assisted finned stack. The housing stays sealed and inference runs continuously.</small></div></li>
+            <li data-k="2"><i>02</i><div><b>NVIDIA Jetson AGX Orin 64GB</b><small>Runs the SEAQR AI Fusion Engine onboard. 275 TOPS-class, 64GB unified memory. No external compute.</small></div></li>
+            <li data-k="3"><i>03</i><div><b>FLIR Boson+ thermal</b><small>640×512 radiometric LWIR, 95° lens, 30/60Hz, with low-profile VPC3 interface module.</small></div></li>
+            <li data-k="4"><i>04</i><div><b>ZWO dual optical cameras</b><small>ASI174MM mono + ASI676MC colour, with a 2.8–12mm F1.6 varifocal lens set at integration.</small></div></li>
+            <li data-k="5"><i>05</i><div><b>IMU · GPS · ADS-B</b><small>BNO055 9-axis IMU, 66-channel 10Hz GPS, and 1090ES ADS-B for cooperative traffic.</small></div></li>
+            <li data-k="6"><i>06</i><div><b>AR-coated optical windows</b><small>Three 2" Edmund Optics windows seal the front apertures while preserving transmission.</small></div></li>
+          </ol>
+        </aside>
+        <div class="pp-m1-benefits">
+          <span class="pp-mono">Key benefits</span>
+          <h3>Why it matters in the field</h3>
+          <ul>
+            <li>Self-contained and field-deployable, with no external compute</li>
+            <li>Multimodal AI fusion at the edge, in real time</li>
+            <li>Sustained performance in a sealed housing through active heat extraction</li>
+            <li>Field of view selectable across 2.8–12mm without changing lenses</li>
+            <li>Non-cooperative (thermal/optical AI) plus cooperative (ADS-B) awareness</li>
+            <li>Ruggedized for vehicle, UAV or tripod mounting</li>
+            <li>Optional 50 TB onboard storage for raw and fused data</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pp-specline">
+        <div><strong>275 TOPS</strong><span>Onboard edge-AI compute</span></div>
+        <div><strong>640×512</strong><span>Radiometric thermal, 95° FOV</span></div>
+        <div><strong>2.8–12 mm</strong><span>Varifocal optical, F1.6</span></div>
+        <div><strong>7 subsystems</strong><span>One sealed, time-synced unit</span></div>
+      </div>
+
+      <div class="pp-subsys-head">
+        <h3>Seven subsystems on one power and data bus.</h3>
+        <p>Managed by the onboard Jetson. Hover a subsystem to locate it on the unit above.</p>
+      </div>
+      <div class="pp-subsys">
+        <article class="pp-sub" data-k="2">
+          <header><span class="pp-mono">Compute</span><i>02</i></header>
+          <h4>NVIDIA Jetson AGX Orin</h4>
+          <p>Hosts the AI Fusion Engine for onboard multimodal detection, tracking and identification of aerial targets, with no external processing.</p>
+        </article>
+        <article class="pp-sub" data-k="1">
+          <header><span class="pp-mono">Cooling</span><i>01</i></header>
+          <h4>Heat-pipe radiator</h4>
+          <p>Four copper heat pipes move compute heat to an external fan-assisted stack, so the housing never opens to outside air.</p>
+        </article>
+        <article class="pp-sub" data-k="3">
+          <header><span class="pp-mono">Thermal</span><i>03</i></header>
+          <h4>FLIR Boson+</h4>
+          <p>640×512 radiometric, 95° / 4.9mm lens, 30/60Hz. VPC3 interface for power, video and USB3 control.</p>
+        </article>
+        <article class="pp-sub wide" data-k="4">
+          <header><span class="pp-mono">Optical</span><i>04</i></header>
+          <h4>ZWO dual cameras + varifocal lens</h4>
+          <p>Mono and colour cameras stream USB3 RAW for texture-rich classification alongside thermal. The 2.8–12mm F1.6 lens is set by hand at integration to fix the field of view for the mount and mission. It can't be changed later because it sits behind a sealed window.</p>
+        </article>
+        <article class="pp-sub" data-k="5">
+          <header><span class="pp-mono">Position</span><i>05</i></header>
+          <h4>IMU + GPS</h4>
+          <p>Fused accelerometer, gyroscope and magnetometer data plus 10Hz absolute position give geotagged, navigation-aware tracks.</p>
+        </article>
+        <article class="pp-sub" data-k="5">
+          <header><span class="pp-mono">Traffic</span><i>05</i></header>
+          <h4>ADS-B awareness</h4>
+          <p>Correlates broadcasting aircraft with the AI's own thermal and optical tracks for a fuller above-surface picture.</p>
+        </article>
+        <article class="pp-sub wide" data-k="6">
+          <header><span class="pp-mono">Protection</span><i>06</i></header>
+          <h4>Sealed optical apertures</h4>
+          <p>Three 2" AR-coated Edmund Optics windows cover the thermal and optical fields of view. They protect the sensors without reducing transmission.</p>
+        </article>
+      </div>
+      <p class="pp-note">Specifications reflect the components used to build the Model One unit and are subject to change without notice. The FLIR Boson thermal camera is export-controlled (U.S. Dept. of Commerce); an export license may be required outside the United States.</p>
+    </div>
+  </section>
+
+  <!-- TIER 1 — MULTI-POD + ACOUSTIC -->
+  <section class="pp-tier pp-dark" id="tier-1" data-screen-label="Tier 1 Multi-pod + acoustic">
+    <div class="pp-wrap">
+      <div class="pp-tier-head">
+        <div>
+          <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 1 · Multi-pod + acoustic</p>
+          <h2 class="pp-h2">Wider eyes. Passive ears<span class="o">.</span></h2>
+          <p class="pp-subtitle">Model Three video unit · SEAQR Acoustic Sensor</p>
+          <p class="pp-lead">Tier 1 replaces the single box with Model Three: two Jetson modules, two thermal pods and three 12 MP colour cameras. It adds the Acoustic Sensor, which hears the electric drones and FPV aircraft that cameras find hard to pick out at low altitude.</p>
+        </div>
+        <div class="pp-tier-num" aria-hidden="true">01</div>
+      </div>
+
+      <!-- Model Three -->
+      <div class="pp-prod">
+        <div class="pp-prod-media">
+          <span class="pp-mono">A · Video</span>
+          <img src="assets/model-three.png" alt="SEAQR SensorKit Model Three" />
+        </div>
+        <div>
+          <p class="pp-mono pp-prod-tag">A · Video · SEAQR™ SensorKit — Model Three</p>
+          <h3>Dual-compute, triple-optical aerial perception unit.<small>A domed thermal housing above a ribbed triple-camera band, with a dual-Jetson compute bay on articulated legs.</small></h3>
+          <p class="pp-lead">Model Three doubles Model One's compute and widens its view. It adds a second thermal pair and a third optical camera for wider-angle, higher-confidence and more resilient detection, tracking and identification in day, night and poor visibility.</p>
+
+          <div class="pp-kpis">
+            <div><strong>2×</strong><span>Jetson AGX Orin 64GB, distributed and redundant</span></div>
+            <div><strong>4×</strong><span>FLIR Boson 640×512 in two dual pods</span></div>
+            <div><strong>3× 12 MP</strong><span>Basler colour, global shutter, 180 fps</span></div>
+            <div><strong>8 TB</strong><span>Removable onboard storage</span></div>
           </div>
-          <p class="anduril-index" aria-hidden="true">2</p>
-        </div>
-        <div class="anduril-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" hidden>
-          <p class="anduril-count">03 / 03</p>
-          <div>
-            <p class="anduril-panel-title">Detect, track, and hand off</p>
-            <p>The same sensing picture, delivered so a partner’s interceptors can act on it. SEAQR provides the tracks. The interceptor is the partner’s system.</p>
+
+          <dl class="pp-rows">
+            <div><dt>Compute</dt><dd>Two Jetson AGX Orin modules split inference and fusion for more throughput, with a <b>degree of redundancy</b> if one module is busy.</dd></div>
+            <div><dt>Cooling</dt><dd>A shared heat-pipe cooler services both Jetsons and exhausts to an external fan-assisted radiator. The housing stays sealed.</dd></div>
+            <div><dt>Thermal</dt><dd>Four FLIR Boson radiometric cameras, 95° FOV each, in two time-synchronised pods for a <b>wider field of regard</b>.</dd></div>
+            <div><dt>Optical</dt><dd>Three Basler boA4096-180cc CoaXPress cameras (4096×3000) through an 8-port CXP-12 frame grabber give multi-angle colour imaging.</dd></div>
+            <div><dt>Position</dt><dd>9-axis IMU plus <b>dual-antenna GNSS/RTK</b> for survey-grade position and true heading that doesn't depend on the magnetometer.</dd></div>
+            <div><dt>Traffic</dt><dd>1090 MHz ADS-B with a 12 dBi collinear antenna. Cruising aircraft are often identified 200–400 km out, long before any camera can resolve them.</dd></div>
+            <div><dt>Links</dt><dd>Quectel RM520N-GL 5G/LTE backhaul for tracks and live video on demand, plus 433 MHz LoRa between nodes.</dd></div>
+          </dl>
+
+          <div class="pp-range">
+            <span class="pp-mono">Thermal detection range · 3 m × 3 m object</span>
+            <div class="pp-range-row"><span>3×3 px</span><i style="--w:33%"></i><span>~293 m</span></div>
+            <div class="pp-range-row"><span>2×2 px</span><i style="--w:50%"></i><span>~440 m</span></div>
+            <div class="pp-range-row"><span>1×1 px</span><i style="--w:100%"></i><span>~879 m</span></div>
+            <p>Geometric limits from a pinhole model (95° FOV, 640 px). 3×3 px is the practical "shape present" baseline. Field performance also depends on thermal contrast and atmosphere.</p>
           </div>
-          <p class="anduril-index" aria-hidden="true">3</p>
         </div>
       </div>
-    </section>
 
-    <section class="anduril-display">
-      <div class="anduril-wrap">
-        <h2>See it.<br />Track it.</h2>
-      </div>
-    </section>
+      <!-- Acoustic -->
+      <div class="pp-prod">
+        <div class="pp-prod-media is-acoustic">
+          <span class="pp-mono">B · Acoustic</span>
+          <img src="assets/acoustic-sensor.png" alt="SEAQR Acoustic Sensor on a tripod mast" />
+        </div>
+        <div>
+          <p class="pp-mono pp-prod-tag">B · Acoustic · Passive · SEAQR™ Acoustic Sensor</p>
+          <h3>Passive detection and bearing of low-signature aerial targets.<small>A tripod-mounted tetrahedral microphone array with parabolic collectors, lateral arms and an IP65 enclosure.</small></h3>
+          <p class="pp-lead">Four high-sensitivity microphones give azimuth and elevation to electric drones and FPV aircraft from a single unit. Two units on a known baseline triangulate a position. It emits nothing.</p>
 
-    <section class="anduril-specs" id="systems">
-      <div class="anduril-wrap anduril-spec-grid">
-        <article class="anduril-spec" id="tier-0">
-          <img src="assets/tier1.png" alt="Boxed optical system" />
-          <h3>Boxed optical system</h3>
-          <dl>
-            <div><dt>Role</dt><dd>Focused observation for science, marine species, or a fixed watch.</dd></div>
-            <div><dt>Compute</dt><dd>NVIDIA Jetson AGX Orin 64GB running the SEAQR AI Fusion Engine on the device.</dd></div>
-            <div><dt>Cameras</dt><dd>FLIR Boson+ 640×512 with a 95° lens. ZWO ASI174MM and ASI676MC with a 2.8–12 mm lens.</dd></div>
-            <div><dt>Navigation</dt><dd>BNO055 IMU, Ultimate GPS, and an ADS-B receiver for cooperative air traffic.</dd></div>
-            <div><dt>Storage</dt><dd>Optional 50 TB on site.</dd></div>
-            <div><dt>Form</dt><dd>One sealed, heat-pipe-cooled field unit.</dd></div>
+          <div class="pp-kpis">
+            <div><strong>4 mics</strong><span>Tetrahedral 3D array, 20 Hz–20 kHz</span></div>
+            <div><strong>&lt; 3°</strong><span>Bearing, azimuth and elevation</span></div>
+            <div><strong>&lt; 700 m</strong><span>For FPV drones</span></div>
+            <div><strong>0 RF</strong><span>Fully passive, no emissions</span></div>
+          </div>
+
+          <div class="pp-caps">
+            <div><span class="pp-mono">01</span><h5>Single-unit bearing</h5><p>Azimuth and elevation to a target from one deployed post, to within 3°.</p></div>
+            <div><span class="pp-mono">02</span><h5>Two-sensor triangulation</h5><p>Two units at a known baseline combine bearing lines into near-real-time position estimates.</p></div>
+            <div><span class="pp-mono">03</span><h5>Electric drone &amp; FPV focus</h5><p>On-device ML tuned to small electric UAS at low altitude, where radar coverage is often limited.</p></div>
+            <div><span class="pp-mono">04</span><h5>Silent layer</h5><p>No radar, no RF transmissions. Complements existing EW and radar layers.</p></div>
+          </div>
+
+          <dl class="pp-rows">
+            <div><dt>Processing</dt><dd>NVIDIA Jetson Nano, on-device ML inference.</dd></div>
+            <div><dt>Links</dt><dd>U-blox LTE Cat 1 cellular, multi-constellation GNSS and optional 433 MHz LoRa. C2 integration available.</dd></div>
+            <div><dt>Power</dt><dd>AC 100–240 V or 5 V DC, up to 25 W, with 4× 18650 backup battery. Optional PoE+.</dd></div>
+            <div><dt>Field</dt><dd>IP65 enclosure, windscreens on all capsules, operates −30 °C to +50 °C. Tripod or fixed install.</dd></div>
           </dl>
-        </article>
-        <article class="anduril-spec" id="tier-1">
-          <img src="assets/Three-Device Sensor Suite.png" alt="Video, acoustic, and radar suite" />
-          <h3>Connected site picture</h3>
-          <dl>
-            <div><dt>Role</dt><dd>A site picture for defense and infrastructure observation.</dd></div>
-            <div><dt>Video</dt><dd>Model Three: two Jetson AGX Orin modules, four FLIR Boson cameras, three Basler 12 MP cameras.</dd></div>
-            <div><dt>Acoustic</dt><dd>Four-microphone array for bearing. A second post about 20 m away adds position.</dd></div>
-            <div><dt>Radar</dt><dd>AISAR P360 passive detection, then close-in active radar for a 3D track.</dd></div>
-            <div><dt>Links</dt><dd>GNSS/RTK, ADS-B, 5G/LTE, LoRa, and 8 TB removable storage.</dd></div>
-            <div><dt>Output</dt><dd>One fused track per target.</dd></div>
-          </dl>
-        </article>
-        <article class="anduril-spec" id="tier-2">
-          <img src="assets/sensormesh.png" alt="Sensing mesh for partner intercept" />
-          <h3>Detect, track, and hand off</h3>
-          <dl>
-            <div><dt>Role</dt><dd>The Tier 1 picture, prepared for a partner interceptor.</dd></div>
-            <div><dt>SEAQR</dt><dd>Visual, acoustic, and radar sensing fused into tracks with identity, position, and time.</dd></div>
-            <div><dt>Partner</dt><dd>Interceptors for the defended site. Integration is scoped to that site.</dd></div>
-            <div><dt>Operator</dt><dd>One picture of what is approaching and where it is going.</dd></div>
-          </dl>
-        </article>
-      </div>
-    </section>
 
-    <section class="anduril-close">
-      <div class="anduril-wrap">
-        <h2>Work with SEAQR</h2>
-        <p>Installation, training, and site integration are part of the system. Tell us the watch you need, and we will scope the tier.</p>
-        <a href="mailto:info@seaqr.org">info@seaqr.org</a>
+          <div class="pp-output"><span class="pp-mono">Reports</span><span>Target type</span><span>Bearing</span><span>Confidence</span><span>Speed estimate</span><span>Timestamp</span></div>
+          <p class="pp-proto">Working prototype, currently in field testing. Specifications subject to change.</p>
+        </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <script>
-    (function () {
-      var tabs = document.querySelectorAll(".anduril-tabs [role='tab']");
-      var panels = document.querySelectorAll(".anduril-panel");
-      tabs.forEach(function (tab) {
-        tab.addEventListener("click", function () {
-          var id = tab.getAttribute("aria-controls");
-          tabs.forEach(function (item) { item.setAttribute("aria-selected", item === tab ? "true" : "false"); });
-          panels.forEach(function (panel) {
-            var on = panel.id === id;
-            panel.hidden = !on;
-            panel.classList.toggle("is-active", on);
-          });
-        });
-      });
-    })();
-  </script>
+  <!-- TIER 2 — + RADAR -->
+  <section class="pp-tier pp-t2" id="tier-2" data-screen-label="Tier 2 Radar">
+    <div class="pp-wrap">
+      <div class="pp-tier-head">
+        <div>
+          <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 2 · Multi-pod + acoustic + radar</p>
+          <h2 class="pp-h2">A connected site picture<span class="o">.</span></h2>
+          <p class="pp-subtitle">Video · Acoustic · Partner radar</p>
+          <p class="pp-lead">Tier 2 adds partner radar to everything in Tier 1. Each sensor covers a gap the others leave open, and the mesh fuses their detections into one track per target. Integration is scoped to the site.</p>
+        </div>
+        <div class="pp-tier-num" aria-hidden="true">02</div>
+      </div>
+
+      <div class="pp-t2-body">
+        <div class="pp-photo" style="aspect-ratio:4/4.3"><img src="assets/Three-Device Sensor Suite.png" alt="Model Three, acoustic sensor, and radar node" /></div>
+        <div>
+          <div class="pp-layers">
+            <div class="pp-layer"><span class="pp-mono">A</span><div><h4>Model Three video</h4><p>Four thermal and three colour cameras for day-and-night identification, plus ADS-B for cooperative traffic.</p></div><em>From Tier 1</em></div>
+            <div class="pp-layer"><span class="pp-mono">B</span><div><h4>Acoustic Sensor</h4><p>Passive bearing and two-post position for electric drones and FPV at low altitude.</p></div><em>From Tier 1</em></div>
+            <div class="pp-layer"><span class="pp-mono">C</span><div><h4>Passive radar</h4><p>AISAR P360 nodes hear a drone and its pilot by their radio links, out to about 20 km depending on the link, with 360° coverage and no emission.</p></div><em class="new">New</em></div>
+            <div class="pp-layer"><span class="pp-mono">D</span><div><h4>Close-in active radar</h4><p>Follows radio-silent and fibre-optic FPV in 3D once they're near the site.</p></div><em class="new">New</em></div>
+          </div>
+          <div class="pp-fused light"><span class="dot" aria-hidden="true"></span><p><b>One fused track per target.</b> Type, bearing, position, confidence and time, delivered to the operator.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIER 3 — + INTERCEPTOR -->
+  <section class="pp-tier pp-dark" id="tier-3" data-screen-label="Tier 3 Interceptor">
+    <div class="pp-wrap">
+      <div class="pp-tier-head">
+        <div>
+          <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 3 · Multi-pod + acoustic + radar + interceptor</p>
+          <h2 class="pp-h2">Detect, track, and hand off<span class="o">.</span></h2>
+          <p class="pp-subtitle">Visual · Acoustic · Radar · Partner interceptors</p>
+          <p class="pp-lead">The full Tier 2 picture, prepared so a partner's interceptors can act on it. SEAQR handles detection, tracking and the shared operational picture. The interceptor is the partner's system.</p>
+        </div>
+        <div class="pp-tier-num" aria-hidden="true">03</div>
+      </div>
+
+      <div class="pp-t2-body">
+        <div class="pp-photo" style="aspect-ratio:4/4.6"><img src="assets/sensormesh.png" alt="SEAQR sensing mesh with partner interceptors" /></div>
+        <div>
+          <div class="pp-split">
+            <div>
+              <p class="pp-mono">SEAQR provides</p>
+              <h4>The picture</h4>
+              <ul>
+                <li>Multi-pod video, acoustic and radar sensing</li>
+                <li>Fused tracks with identity, position and time</li>
+                <li>One operator view of what's approaching and where it's going</li>
+              </ul>
+            </div>
+            <div>
+              <p class="pp-mono">Partner provides</p>
+              <h4>The response</h4>
+              <ul>
+                <li>Interceptors for the defended site</li>
+                <li>Engagement decisions and effectors</li>
+                <li>Integration scoped to that site</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pp-flow">
+            <span>Detect</span><i>→</i><span>Track</span><i>→</i><span>Fuse</span><i>→</i><span class="last">Hand off</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section class="pp-compare" id="compare" data-screen-label="Compare">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Compare tiers</p>
+      <h2 class="pp-h2">Pick the watch you need<span class="o">.</span></h2>
+      <div class="pp-ctable four">
+        <div class="k"></div>
+        <div class="h"><small>Tier 0</small>Single unit</div>
+        <div class="h"><small>Tier 1</small>Multi-pod + acoustic</div>
+        <div class="h"><small>Tier 2</small>+ Radar</div>
+        <div class="h"><small>Tier 3</small>+ Interceptor</div>
+
+        <div class="k">Video unit</div>
+        <div>Model One</div>
+        <div>Model Three</div>
+        <div>Model Three</div>
+        <div>Model Three</div>
+
+        <div class="k">Compute</div>
+        <div>1× Jetson AGX Orin</div>
+        <div>2× Jetson AGX Orin</div>
+        <div>2× Jetson AGX Orin</div>
+        <div>2× Jetson AGX Orin</div>
+
+        <div class="k">Thermal</div>
+        <div>1× FLIR Boson+</div>
+        <div>4× FLIR Boson, two pods</div>
+        <div>4× FLIR Boson, two pods</div>
+        <div>4× FLIR Boson, two pods</div>
+
+        <div class="k">Optical</div>
+        <div>ZWO mono + colour</div>
+        <div>3× Basler 12 MP</div>
+        <div>3× Basler 12 MP</div>
+        <div>3× Basler 12 MP</div>
+
+        <div class="k">Acoustic</div>
+        <div class="n">—</div>
+        <div class="y">Bearing + position</div>
+        <div class="y">Bearing + position</div>
+        <div class="y">Bearing + position</div>
+
+        <div class="k">Radar</div>
+        <div class="n">—</div>
+        <div class="n">—</div>
+        <div class="y">Passive + close-in active</div>
+        <div class="y">Passive + close-in active</div>
+
+        <div class="k">Interceptor</div>
+        <div class="n">—</div>
+        <div class="n">—</div>
+        <div class="n">—</div>
+        <div class="y">Partner-provided</div>
+
+        <div class="k">Storage</div>
+        <div>Optional 50 TB</div>
+        <div>8 TB removable</div>
+        <div>8 TB removable</div>
+        <div>8 TB removable</div>
+
+        <div class="k">Output</div>
+        <div>Fused, geotagged detections</div>
+        <div>Fused tracks + acoustic bearings</div>
+        <div>One fused track per target</div>
+        <div>Tracks handed to interceptors</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="pp-close pp-dark" data-screen-label="Contact">
+    <div class="pp-wrap">
+      <div>
+        <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Work with SEAQR</p>
+        <h2 class="pp-h2">Tell us the watch you need.<br />We'll scope the tier<span class="o">.</span></h2>
+        <p class="pp-lead">Installation, training and site integration are part of every system.</p>
+      </div>
+      <div class="pp-close-actions">
+        <a class="button orange-button" href="mailto:info@seaqr.org">Scope a system <span aria-hidden="true">↗</span></a>
+        <a class="hero-hardware-link" href="index.html#solutions">Back to solutions <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <div class="container">
@@ -172,10 +497,46 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2017-2025 SEAQR. All rights reserved.</span>
+        <span>© 2017-2026 SEAQR. All rights reserved.</span>
         <a href="#">Privacy Policy</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var hots = document.querySelectorAll(".pp-hot");
+      var items = document.querySelectorAll(".pp-cad-legend li");
+      var subs = document.querySelectorAll(".pp-sub");
+      function setK(k) {
+        hots.forEach(function (h) { h.classList.toggle("is-on", h.dataset.k === k); });
+        items.forEach(function (i) { i.classList.toggle("is-on", i.dataset.k === k); });
+        subs.forEach(function (s) { s.classList.toggle("is-on", s.dataset.k === k); });
+      }
+      [].forEach.call(hots, function (h) {
+        h.addEventListener("mouseenter", function () { setK(h.dataset.k); });
+        h.addEventListener("click", function () { setK(h.dataset.k); });
+      });
+      [].forEach.call(items, function (i) {
+        i.addEventListener("mouseenter", function () { setK(i.dataset.k); });
+        i.addEventListener("click", function () { setK(i.dataset.k); });
+      });
+      [].forEach.call(subs, function (s) { s.addEventListener("mouseenter", function () { setK(s.dataset.k); }); });
+      setK("2");
+
+      var links = document.querySelectorAll(".pp-subnav nav a");
+      var ids = ["overview", "tier-0", "tier-1", "tier-2", "tier-3", "compare"];
+      function spy() {
+        var cur = "";
+        ids.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top < 220) cur = id;
+        });
+        links.forEach(function (l) { l.classList.toggle("is-on", l.dataset.spy === cur); });
+      }
+      window.addEventListener("scroll", spy, { passive: true });
+      spy();
+    })();
+  </script>
 </body>
 </html>

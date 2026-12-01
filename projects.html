@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Projects — SEAQR</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="product-page.css" />
+  <link rel="stylesheet" href="projects-page.css" />
 </head>
 <body>
   <header class="site-header">
@@ -23,28 +25,84 @@
     </div>
   </header>
 
-  <section class="projects-hero">
-    <div class="projects-hero-bg" aria-hidden="true">
-      <img src="assets/projects-hero-bg.png" alt="" />
-    </div>
-    <div class="container projects-hero-content">
-      <h1>Turning Research Into Real-World Intelligence</h1>
-      <p>A showcase of active projects and breakthrough technologies transforming AI research into real-world impact. From Antarctic marine conservation and Baltic Sea anomaly research to advanced aerial detection and global industrial deployments, these projects highlight how our AI systems move from the lab to extreme environments, delivering real-time detection, reliable performance, and measurable results across oceans, industries, and continents.</p>
-      <div class="projects-hero-actions">
-        <a class="btn-outline" href="#projects">View Projects</a>
-        <a class="btn-outline btn-outline-soft" href="products.html">Our Technology</a>
+  <!-- HERO -->
+  <section class="pp-hero pj-hero" data-screen-label="Hero">
+    <div class="pp-hero-bg" aria-hidden="true"></div>
+    <div class="pp-wrap">
+      <div class="pp-hero-copy">
+        <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Projects / In the field</p>
+        <h1 style="max-width:1000px">From the Antarctic<br />to the Baltic. Sensing<br />that leaves the lab<span class="o">.</span></h1>
+        <p class="pp-hero-desc">SEAQR systems are deployed on research vessels, at defended sites and across camera meshes, with partners in science and defense. Each project is a real environment, a real dataset and a step up the system ladder.</p>
+      </div>
+      <div class="pj-facts">
+        <div><strong>6</strong><span>Projects, active and upcoming</span></div>
+        <div><strong>5</strong><span>Partners in science and defense</span></div>
+        <div><strong>Tier 0–3</strong><span>Systems deployed or planned</span></div>
+        <div><strong>Sea · Air</strong><span>Maritime and aerial observation</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section dark projects-list" id="projects">
+  <!-- STICKY SUBNAV -->
+  <div class="pp-subnav">
+    <div class="pp-wrap">
+      <nav aria-label="Projects sections">
+        <a href="#featured" data-spy="featured"><span class="pp-mono">01</span><span class="lbl">Featured</span></a>
+        <a href="#projects" data-spy="projects"><span class="pp-mono">02</span><span class="lbl">Active projects</span></a>
+        <a href="#tiers" data-spy="tiers"><span class="pp-mono">03</span><span class="lbl">Systems used</span></a>
+        <a href="#milestones" data-spy="milestones"><span class="pp-mono">04</span><span class="lbl">Milestones</span></a>
+      </nav>
+      <a class="pp-cta" href="#join">Partner with us <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <!-- FEATURED -->
+  <section class="pj-featured" id="featured" data-screen-label="Featured project">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Featured deployment</p>
+      <h2 class="pp-h2">Whale detection aboard the research vessel Noosfera<span class="o">.</span></h2>
+
+      <div class="pj-feat">
+        <div class="pj-feat-media">
+          <img src="assets/proj-1.png" alt="Research vessel Noosfera among Antarctic ice" />
+          <div class="pj-meta">
+            <span class="pp-mono">October 31, 2025</span>
+            <span class="pp-mono">Antarctic waters</span>
+          </div>
+        </div>
+        <div class="pj-feat-copy">
+          <span class="pj-tierchip"><b>T0</b> Single sealed unit · Marine science</span>
+          <h3>Multi-whale detection and tracking.</h3>
+          <p class="pp-subtitle">With the National Antarctic Scientific Center of Ukraine</p>
+          <dl class="pj-csr">
+            <div><dt>Challenge</dt><dd>Whale surveys depend on human observers, and weather, light and the size of the ocean limit what they can see.</dd></div>
+            <div><dt>Solution</dt><dd>SEAQR's AI system aboard Noosfera detects and tracks cetaceans and other above-water objects in real time, with 120° coverage around the vessel.</dd></div>
+            <div><dt>Result</dt><dd>A mobile monitoring platform that logs every sighting, supporting conservation and behavioural research in Antarctic waters.</dd></div>
+          </dl>
+          <div class="pj-feat-foot">
+            <a class="button orange-button" href="noosfera-project.html">Read the project <span aria-hidden="true">↗</span></a>
+            <a class="hero-hardware-link" href="products.html#tier-0">See the system <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTIVE PROJECTS — original design kept -->
+  <section class="section dark projects-list" id="projects" data-screen-label="Active projects">
     <div class="container">
       <div class="section-head">
         <h2 class="section-title">Active Projects</h2>
         <p class="section-copy">Advancing marine AI technology across the globe through innovative partnerships and cutting-edge research.</p>
       </div>
+      <div class="pj-filter" role="group" aria-label="Filter projects">
+        <button type="button" data-f="all" aria-pressed="true">All<span>6</span></button>
+        <button type="button" data-f="defense" aria-pressed="false">Defense<span>3</span></button>
+        <button type="button" data-f="science" aria-pressed="false">Science<span>2</span></button>
+        <button type="button" data-f="discovery" aria-pressed="false">Discovery<span>1</span></button>
+      </div>
       <div class="project-cards" id="project-cards">
-        <a class="project-card" href="ukraine-cip-project.html">
+        <a class="project-card" data-cat="defense" href="ukraine-cip-project.html">
           <div class="project-card-media"><img src="assets/criticalprotection.png" alt="Critical Infrastructure Protection for Miltech Projects in Ukraine" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> Ongoing</span>
@@ -56,7 +114,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" href="noosfera-project.html">
+        <a class="project-card" data-cat="science" href="noosfera-project.html">
           <div class="project-card-media"><img src="assets/proj-1.png" alt="Research Vessel Noosfera" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> October 31, 2025</span>
@@ -68,7 +126,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" href="baltic-project.html">
+        <a class="project-card" data-cat="science" href="baltic-project.html">
           <div class="project-card-media"><img src="assets/proj-2.png" alt="Baltic Sea Research" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> June 06, 2025</span>
@@ -80,7 +138,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" href="big-data-project.html">
+        <a class="project-card" data-cat="discovery" href="big-data-project.html">
           <div class="project-card-media"><img src="assets/UAP2.png" alt="Big Data for Anomaly Identification" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
@@ -92,7 +150,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" href="other-minds-project.html">
+        <a class="project-card" data-cat="defense" href="other-minds-project.html">
           <div class="project-card-media"><img src="assets/other_minds.jpg" alt="Aerial surveillance with Other Minds" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
@@ -104,7 +162,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" href="eu-miltech-project.html">
+        <a class="project-card" data-cat="defense" href="eu-miltech-project.html">
           <div class="project-card-media"><img src="assets/one_camera.png" alt="AI and Software for Miltech Projects in the EU" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> Active project</span>
@@ -119,66 +177,113 @@
     </div>
   </section>
 
-  <section class="milestones">
-    <div class="container">
-      <h2 class="milestones-label">Development Milestones</h2>
-      <div class="milestones-grid">
-        <div class="milestones-media">
-          <img src="assets/milestones-lab.png" alt="Development milestones" />
-        </div>
-        <div class="milestones-copy">
-          <div>
-            <h3>From Lab to Global Impact</h3>
-            <p>Our journey began in a university research lab, where early prototypes demonstrated the potential of AI-powered object detection. Those first systems were bulky, expensive, and required extensive calibration. But they proved a fundamental concept: machines could be taught to see and understand objects with superhuman speed and consistency.</p>
+  <!-- PROJECTS × TIERS -->
+  <section class="pj-matrix-sec" id="tiers" data-screen-label="Systems used">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Systems in the field</p>
+      <h2 class="pp-h2">Every project runs on a product tier<span class="o">.</span></h2>
+      <p class="pp-lead">Science deployments start with the single sealed unit. Defense sites move up the ladder, adding acoustic sensing, radar and partner interceptors.</p>
+
+      <div class="pj-matrix">
+        <div class="h">Project</div>
+        <div class="h">T0<b>Single unit</b></div>
+        <div class="h">T1<b>+ Acoustic</b></div>
+        <div class="h">T2<b>+ Radar</b></div>
+        <div class="h">T3<b>+ Interceptor</b></div>
+        <div class="h">Status</div>
+
+        <div class="p"><img src="assets/proj-1.png" alt="" />Research Vessel Noosfera</div>
+        <div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
+        <div class="s">Deployed · Oct 2025</div>
+
+        <div class="p"><img src="assets/proj-2.png" alt="" />Baltic Sea Research</div>
+        <div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
+        <div class="s">Deployed · Jun 2025</div>
+
+        <div class="p"><img src="assets/one_camera.png" alt="" />AI and Software for EU Miltech</div>
+        <div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
+        <div class="s">Active · camera mesh</div>
+
+        <div class="p"><img src="assets/criticalprotection.png" alt="" />Critical Infrastructure, Ukraine</div>
+        <div class="c"><span class="dot"></span></div><div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
+        <div class="s">Ongoing</div>
+
+        <div class="p"><img src="assets/UAP2.png" alt="" />Big Data for Anomaly Identification</div>
+        <div class="c"><span class="dot o"></span></div><div class="c"><span class="dot o"></span></div><div class="c"><span class="dot o"></span></div><div class="c"><span class="dash"></span></div>
+        <div class="s">Coming soon</div>
+
+        <div class="p"><img src="assets/other_minds.jpg" alt="" />Aerial Surveillance, Other Minds</div>
+        <div class="c"><span class="dot o"></span></div><div class="c"><span class="dot o"></span></div><div class="c"><span class="dot o"></span></div><div class="c"><span class="dot o"></span></div>
+        <div class="s">Coming soon</div>
+      </div>
+      <div class="pj-legend">
+        <span><i class="dot"></i>Deployed or active</span>
+        <span><i class="dot o"></i>Planned</span>
+        <a class="hero-hardware-link" style="color:#000;border-bottom-color:#00000033;margin-left:auto" href="products.html#overview">Compare product tiers <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MILESTONES -->
+  <section class="pj-mile pp-dark" id="milestones" data-screen-label="Milestones">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Development milestones</p>
+      <h2 class="pp-h2">From a university lab<br />to extreme environments<span class="o">.</span></h2>
+      <div class="pj-mile-grid">
+        <div class="pj-mile-media"><img src="assets/milestones-lab.png" alt="SEAQR research lab" /></div>
+        <div class="pj-steps">
+          <div class="pj-step">
+            <span class="pp-mono">Stage 01 · Research</span>
+            <h3>From lab to proof</h3>
+            <p>It began in a university research lab. The early prototypes were bulky and expensive, and they needed careful calibration. They proved that machines can be taught to see and understand objects quickly and consistently.</p>
           </div>
-          <div>
-            <h3>Real-World Deployment</h3>
-            <p>The transition from laboratory to real-world deployment presented challenges we hadn't anticipated. Industrial environments are harsh, unpredictable, and unforgiving. Our systems had to perform flawlessly in dusty factories, cold warehouses, and vibrating production lines. Each deployment taught us valuable lessons that shaped our technology.</p>
+          <div class="pj-step">
+            <span class="pp-mono">Stage 02 · Field</span>
+            <h3>Real-world deployment</h3>
+            <p>Field environments are harsh and unpredictable. Every deployment, from rough seas to cold, vibrating platforms, taught us lessons that shaped the hardware and software.</p>
           </div>
-          <div>
-            <h3>Partnership &amp; Refinement</h3>
-            <p>Through partnerships with forward-thinking manufacturers, we refined our approach. We learned that the best AI systems aren't just accurate—they're reliable, maintainable, and integrate seamlessly into existing workflows. This insight drove us to create not just detection algorithms, but complete systems designed for the realities of industrial operation.</p>
+          <div class="pj-step">
+            <span class="pp-mono">Stage 03 · Partnership</span>
+            <h3>Partnership and refinement</h3>
+            <p>Working with partners showed us that the best AI systems are reliable and maintainable as well as accurate, and fit into existing workflows. That drove us to build complete systems rather than algorithms alone.</p>
+          </div>
+          <div class="pj-step">
+            <span class="pp-mono">Now · Systems</span>
+            <h3>A ladder of sensing systems</h3>
+            <p>Today the work is packaged as four product tiers. They run from a single sealed unit to a fused site picture handed to partner interceptors.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="projects-stats">
-    <div class="projects-stats-bg" aria-hidden="true">
-      <img src="assets/projects-stats-bg.png" alt="" />
-    </div>
-    <div class="container projects-stats-row">
-      <div class="stat-card">
-        <strong>500+</strong>
-        <span>Active installations across 6 continents</span>
-      </div>
-      <div class="stat-card">
-        <strong>10B+</strong>
-        <span>Objects detected monthly</span>
-      </div>
-      <div class="stat-card">
-        <strong>99.7%</strong>
-        <span>Average system uptime</span>
-      </div>
-      <div class="stat-card">
-        <strong>35+</strong>
-        <span>Industries served globally</span>
+  <!-- PARTNERS -->
+  <section class="pj-partners" data-screen-label="Partners">
+    <div class="pp-wrap">
+      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Working with</p>
+      <div class="pj-logos">
+        <img src="assets/partner-nordita.png" alt="NORDITA" />
+        <img src="assets/partner-nasc.png" alt="National Antarctic Scientific Center" />
+        <span class="stealth"><img src="assets/partner-stealth.png" alt="" /> Stealth mode</span>
       </div>
     </div>
   </section>
 
-  <section class="join-cta">
-    <div class="container join-cta-inner">
-      <h2>Join Our Next Project</h2>
-      <p>We're always looking for innovative partners to collaborate with on groundbreaking detection projects. Let's shape the future together.</p>
-      <form class="join-cta-form" action="mailto:info@seaqr.org" method="get">
-        <input type="email" name="email" required placeholder="Enter your email address" />
-        <button type="submit" class="join-cta-btn">
-          <span>Partner With Us</span>
-          <img src="assets/icon-arrow-right.svg" alt="" />
-        </button>
-      </form>
+  <!-- JOIN -->
+  <section class="pp-close pp-dark" id="join" data-screen-label="Join">
+    <div class="pp-wrap">
+      <div>
+        <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Join our next project</p>
+        <h2 class="pp-h2">Bring us your environment.<br />We'll bring the sensing<span class="o">.</span></h2>
+        <p class="pp-lead">We're always looking for partners in research, infrastructure and defense to collaborate on new detection projects.</p>
+      </div>
+      <div class="pp-close-actions">
+        <form class="pj-join-form" action="mailto:info@seaqr.org" method="get">
+          <input type="email" name="email" required placeholder="Your email address" aria-label="Email address" />
+          <button type="submit" class="button orange-button">Partner with us <span aria-hidden="true">↗</span></button>
+        </form>
+        <a class="hero-hardware-link" href="products.html">Explore our systems <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </section>
 
@@ -210,10 +315,39 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2017-2025 SEAQR. All rights reserved.</span>
+        <span>© 2017-2026 SEAQR. All rights reserved.</span>
         <a href="#">Privacy Policy</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      // Filter for Active Projects
+      var btns = document.querySelectorAll(".pj-filter button");
+      var cards = document.querySelectorAll("#project-cards .project-card");
+      [].forEach.call(btns, function (b) {
+        b.addEventListener("click", function () {
+          var f = b.dataset.f;
+          btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          cards.forEach(function (c) { c.hidden = !(f === "all" || c.dataset.cat === f); });
+        });
+      });
+
+      // Scroll spy
+      var links = document.querySelectorAll(".pp-subnav nav a");
+      var ids = ["featured", "projects", "tiers", "milestones"];
+      function spy() {
+        var cur = "";
+        ids.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top < 220) cur = id;
+        });
+        links.forEach(function (l) { l.classList.toggle("is-on", l.dataset.spy === cur); });
+      }
+      window.addEventListener("scroll", spy, { passive: true });
+      spy();
+    })();
+  </script>
 </body>
 </html>
