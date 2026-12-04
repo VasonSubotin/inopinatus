@@ -332,7 +332,12 @@
       [].forEach.call(btns, function (b) {
         b.addEventListener("click", function () { applyFilter(b); });
       });
-      applyFilter(document.querySelector('.pj-filter button[data-f="defense"]'));
+      var initial = new URLSearchParams(location.search).get("filter") === "science" ? "science" : "defense";
+      applyFilter(document.querySelector('.pj-filter button[data-f="' + initial + '"]'));
+      if (initial === "science" || location.hash === "#projects") {
+        var section = document.getElementById("projects");
+        if (section) section.scrollIntoView();
+      }
 
       // Scroll spy
       var links = document.querySelectorAll(".pp-subnav nav a");

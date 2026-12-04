@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SEAQR — Discovery of novel forms of life</title>
-  <link rel="stylesheet" href="styles.css?v=solution-unwrap" />
+  <link rel="stylesheet" href="styles.css?v=problem-tabs" />
   <script src="hero-motion.js" defer></script>
 </head>
 <body>
@@ -105,36 +105,40 @@
         <h2 class="section-title">New challenges require new solutions</h2>
         <p class="section-copy">Across science, the judiciary, and defense, agencies on the ground face the same strategic problem: sensing complex, changing environments, automating the capture of facts, and turning fleeting observations into evidence that can be reviewed and acted on.</p>
       </div>
-      <div class="problem-grid">
-        <a class="problem-item" href="projects.html">
+      <div class="problem-filter" role="group" aria-label="Filter challenges">
+        <button type="button" data-f="defense" aria-pressed="true">Defense<span>2</span></button>
+        <button type="button" data-f="science" aria-pressed="false">Science<span>3</span></button>
+      </div>
+      <div class="problem-grid" id="problem-cards">
+        <a class="problem-item" data-cat="defense" href="projects.html#projects">
           <div class="problem-item-media"><img src="assets/criticalprotection.png" alt="Critical infrastructure protection" /></div>
           <p class="problem-label">01 / DEFENSE</p>
           <h3>Critical infrastructure protection</h3>
           <p>In the context of modern wars, critical infrastructure is a high-value asset that can be destroyed quickly and easily.</p>
           <span class="problem-link">See the approach <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="problem-item" href="projects.html">
+        <a class="problem-item" data-cat="science" href="projects.html?filter=science#projects" hidden>
           <div class="problem-item-media"><img src="assets/whaleforproblems.png" alt="Identifying marine species" /></div>
           <p class="problem-label">02 / MARINE SCIENCE</p>
           <h3>Identifying marine species</h3>
           <p>Surfacing animals can be brief and difficult to spot. Researchers need repeatable observations they can review and compare.</p>
           <span class="problem-link">See the approach <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="problem-item" href="projects.html">
+        <a class="problem-item" data-cat="science" href="projects.html?filter=science#projects" hidden>
           <div class="problem-item-media"><img src="assets/birdsforproblem.png" alt="Airborne species tracking" /></div>
           <p class="problem-label">03 / SCIENTIFIC OBSERVATION</p>
           <h3>Airborne species tracking</h3>
           <p>Birds and other small moving objects need to be distinguished from background clutter and followed across changing scenes.</p>
           <span class="problem-link">See the approach <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="problem-item" href="projects.html">
+        <a class="problem-item" data-cat="science" href="projects.html?filter=science#projects" hidden>
           <div class="problem-item-media"><img src="assets/UAP2.png" alt="Anomaly detection" /></div>
           <p class="problem-label">04 / DISCOVERY</p>
           <h3>Anomaly detection</h3>
           <p>Unfamiliar observations need recorded evidence and context before they can be identified or investigated.</p>
           <span class="problem-link">See the approach <span aria-hidden="true">↗</span></span>
         </a>
-        <a class="problem-item" href="projects.html">
+        <a class="problem-item" data-cat="defense" href="projects.html#projects">
           <div class="problem-item-media"><img src="assets/trinagulaenforproblem.png" alt="Network coverage" /></div>
           <p class="problem-label">05 / COVERAGE</p>
           <h3>Network coverage</h3>
@@ -320,5 +324,20 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var btns = document.querySelectorAll(".problem-filter button");
+      var cards = document.querySelectorAll("#problem-cards .problem-item");
+      function applyFilter(b) {
+        var f = b.dataset.f;
+        btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        cards.forEach(function (c) { c.hidden = c.dataset.cat !== f; });
+      }
+      [].forEach.call(btns, function (b) {
+        b.addEventListener("click", function () { applyFilter(b); });
+      });
+      applyFilter(document.querySelector('.problem-filter button[data-f="defense"]'));
+    })();
+  </script>
 </body>
 </html>
