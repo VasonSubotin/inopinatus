@@ -96,10 +96,8 @@
         <p class="section-copy">Advancing marine AI technology across the globe through innovative partnerships and cutting-edge research.</p>
       </div>
       <div class="pj-filter" role="group" aria-label="Filter projects">
-        <button type="button" data-f="all" aria-pressed="true">All<span>6</span></button>
-        <button type="button" data-f="defense" aria-pressed="false">Defense<span>3</span></button>
-        <button type="button" data-f="science" aria-pressed="false">Science<span>2</span></button>
-        <button type="button" data-f="discovery" aria-pressed="false">Discovery<span>1</span></button>
+        <button type="button" data-f="defense" aria-pressed="true">Defense<span>3</span></button>
+        <button type="button" data-f="science" aria-pressed="false">Science<span>3</span></button>
       </div>
       <div class="project-cards" id="project-cards">
         <a class="project-card" data-cat="defense" href="ukraine-cip-project.html">
@@ -114,7 +112,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" data-cat="science" href="noosfera-project.html">
+        <a class="project-card" data-cat="science" href="noosfera-project.html" hidden>
           <div class="project-card-media"><img src="assets/proj-1.png" alt="Research Vessel Noosfera" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> October 31, 2025</span>
@@ -126,7 +124,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" data-cat="science" href="baltic-project.html">
+        <a class="project-card" data-cat="science" href="baltic-project.html" hidden>
           <div class="project-card-media"><img src="assets/proj-2.png" alt="Baltic Sea Research" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> June 06, 2025</span>
@@ -138,7 +136,7 @@
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
-        <a class="project-card" data-cat="discovery" href="big-data-project.html">
+        <a class="project-card" data-cat="science" href="big-data-project.html" hidden>
           <div class="project-card-media"><img src="assets/UAP2.png" alt="Big Data for Anomaly Identification" /></div>
           <div class="project-card-meta">
             <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
@@ -147,18 +145,6 @@
           <h3>Big Data for Anomaly Identification</h3>
           <p class="project-card-sub">Visual · Acoustic · Partner radar</p>
           <p class="project-card-body">Extend the visual–acoustic configuration with partner radar for defense and infrastructure observation, with integration scoped to the site.</p>
-          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
-        </a>
-
-        <a class="project-card" data-cat="defense" href="other-minds-project.html">
-          <div class="project-card-media"><img src="assets/other_minds.jpg" alt="Aerial surveillance with Other Minds" /></div>
-          <div class="project-card-meta">
-            <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
-            <span><img src="assets/icon-pin.svg" alt="" /> Location TBD</span>
-          </div>
-          <h3>Aerial surveillance with Other Minds</h3>
-          <p class="project-card-sub">Visual · Acoustic · Radar · Partner interceptors</p>
-          <p class="project-card-body">With partner-provided interceptors for defended sites, while SEAQR sensing handles detection, tracking, and the shared operational picture.</p>
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
 
@@ -171,6 +157,18 @@
           <h3>AI and Software for Miltech Projects in the EU</h3>
           <p class="project-card-sub">Optical flow · Camera mesh · European partner</p>
           <p class="project-card-body">Optical-flow software for a mesh of single-camera units — edge detection and tracking developed with our European partner.</p>
+          <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
+        </a>
+
+        <a class="project-card" data-cat="defense" href="other-minds-project.html">
+          <div class="project-card-media"><img src="assets/other_minds.jpg" alt="Aerial surveillance with Other Minds" /></div>
+          <div class="project-card-meta">
+            <span><img src="assets/icon-calendar.svg" alt="" /> Coming soon</span>
+            <span><img src="assets/icon-pin.svg" alt="" /> Location TBD</span>
+          </div>
+          <h3>Aerial surveillance with Other Minds</h3>
+          <p class="project-card-sub">Visual · Acoustic · Radar · Partner interceptors</p>
+          <p class="project-card-body">With partner-provided interceptors for defended sites, while SEAQR sensing handles detection, tracking, and the shared operational picture.</p>
           <span class="project-card-cta">Read project <span aria-hidden="true">↗</span></span>
         </a>
       </div>
@@ -204,7 +202,7 @@
         <div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
         <div class="s">Active · camera mesh</div>
 
-        <div class="p"><img src="assets/criticalprotection.png" alt="" />Critical Infrastructure, Ukraine</div>
+        <div class="p"><img src="assets/criticalprotection.png" alt="" />Critical Infrastructure, EU</div>
         <div class="c"><span class="dot"></span></div><div class="c"><span class="dot"></span></div><div class="c"><span class="dash"></span></div><div class="c"><span class="dash"></span></div>
         <div class="s">Ongoing</div>
 
@@ -326,13 +324,15 @@
       // Filter for Active Projects
       var btns = document.querySelectorAll(".pj-filter button");
       var cards = document.querySelectorAll("#project-cards .project-card");
+      function applyFilter(b) {
+        var f = b.dataset.f;
+        btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        cards.forEach(function (c) { c.hidden = c.dataset.cat !== f; });
+      }
       [].forEach.call(btns, function (b) {
-        b.addEventListener("click", function () {
-          var f = b.dataset.f;
-          btns.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-          cards.forEach(function (c) { c.hidden = !(f === "all" || c.dataset.cat === f); });
-        });
+        b.addEventListener("click", function () { applyFilter(b); });
       });
+      applyFilter(document.querySelector('.pj-filter button[data-f="defense"]'));
 
       // Scroll spy
       var links = document.querySelectorAll(".pp-subnav nav a");

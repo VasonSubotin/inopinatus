@@ -1043,6 +1043,21 @@ ul {
   transform: scale(1.3);
 }
 
+.solution-card-media-fit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 8px;
+}
+
+.solution-card-media-fit img {
+  width: auto;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
 .solution-card-label {
   color: #d9d9d9;
   font-size: 11px;

@@ -119,8 +119,7 @@
   align-self: center; justify-self: center;
 }
 .pp-rung-media.top img { object-fit: cover; object-position: center 22%; padding: 0; }
-.pp-rung .pp-mono { color: #d9d9d9; font-size: 10.5px; padding: 6px 8px 0; display: flex; justify-content: space-between; }
-.pp-rung .pp-mono b { color: var(--orange); font-weight: 500; }
+.pp-rung .pp-mono { color: #d9d9d9; font-size: 10.5px; padding: 6px 8px 0; display: flex; }
 .pp-rung h3 { color: var(--blue); font-size: 22px; font-weight: 600; line-height: 1.2; padding: 0 8px; }
 .pp-rung p { color: #c8d0d6; font-size: 14px; font-weight: 300; line-height: 1.55; padding: 0 8px; flex: 1; }
 .pp-rung .pp-adds { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 8px; }
@@ -221,9 +220,8 @@
 .pp-subsys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: #e3e7eb; border: 1px solid #e3e7eb; border-radius: 16px; overflow: hidden; margin-top: 40px; }
 .pp-sub { background: #fff; padding: 30px 28px 32px; display: flex; flex-direction: column; gap: 12px; transition: background .25s; }
 .pp-sub.is-on { background: #eef5ff; }
-.pp-sub header { display: flex; justify-content: space-between; align-items: center; }
+.pp-sub header { display: flex; align-items: center; }
 .pp-sub header .pp-mono { color: var(--blue); }
-.pp-sub header i { font: 500 11px var(--mono); font-style: normal; color: var(--orange); }
 .pp-sub h4 { font-size: 19px; font-weight: 600; line-height: 1.25; }
 .pp-sub p { color: var(--text-muted); font-size: 14.5px; line-height: 1.6; }
 .pp-sub.wide { grid-column: span 2; }
