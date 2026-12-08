@@ -123,7 +123,7 @@
       <div class="pp-tier-head">
         <div>
           <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 0 · SEAQR™ SensorKit — Model One</p>
-          <h2 class="pp-h2">A multi-modal aerial perception unit, in one sealed box<span class="o">.</span></h2>
+          <h2 class="pp-h2">A unimodal aerial perception unit, in one sealed box<span class="o">.</span></h2>
           <p class="pp-subtitle">Fielded hardware configuration, built and field-ready.</p>
           <p class="pp-lead">Edge-AI compute, a radiometric thermal camera, dual optical cameras, IMU, GPS and ADS-B sit behind AR-coated windows in one enclosure. The SEAQR AI Fusion Engine runs onboard to detect, track and identify above-surface targets by day, by night and in poor visibility.</p>
         </div>
@@ -136,8 +136,8 @@
             <div class="pp-cad-img" style="width:190%;left:-42%;top:20px">
               <img src="assets/tier1.png" alt="Model One field unit on a tripod" />
               <button class="pp-hot" data-k="1" style="left:74%;top:20%" aria-label="Cooling radiator">1</button>
-              <button class="pp-hot" data-k="2" style="left:64%;top:25%" aria-label="Jetson AGX Orin">2</button>
-              <button class="pp-hot" data-k="3" style="left:31%;top:20%" aria-label="FLIR Boson+">3</button>
+              <button class="pp-hot" data-k="2" style="left:64%;top:25%" aria-label="Computing Unit">2</button>
+              <button class="pp-hot" data-k="3" style="left:31%;top:20%" aria-label="IR camera">3</button>
               <button class="pp-hot" data-k="4" style="left:41%;top:20%" aria-label="ZWO optical cameras">4</button>
               <button class="pp-hot" data-k="5" style="left:50%;top:12.8%" aria-label="IMU, GPS and ADS-B">5</button>
               <button class="pp-hot" data-k="6" style="left:51%;top:20%" aria-label="AR-coated windows">6</button>
@@ -146,80 +146,74 @@
           <p class="pp-cad-caption pp-mono">Model One · indicative callouts</p>
         </div>
         <aside class="pp-cad-legend">
-          <p class="pp-mono">Inside the enclosure</p>
-          <ol>
-            <li data-k="1"><i>01</i><div><b>Heat-pipe cooling radiator</b><small>Four copper heat pipes carry Jetson heat to an external, fan-assisted finned stack. The housing stays sealed and inference runs continuously.</small></div></li>
-            <li data-k="2"><i>02</i><div><b>NVIDIA Jetson AGX Orin 64GB</b><small>Runs the SEAQR AI Fusion Engine onboard. 275 TOPS-class, 64GB unified memory. No external compute.</small></div></li>
-            <li data-k="3"><i>03</i><div><b>FLIR Boson+ thermal</b><small>640×512 radiometric LWIR, 95° lens, 30/60Hz, with low-profile VPC3 interface module.</small></div></li>
-            <li data-k="4"><i>04</i><div><b>ZWO dual optical cameras</b><small>ASI174MM mono + ASI676MC colour, with a 2.8–12mm F1.6 varifocal lens set at integration.</small></div></li>
-            <li data-k="5"><i>05</i><div><b>IMU · GPS · ADS-B</b><small>BNO055 9-axis IMU, 66-channel 10Hz GPS, and 1090ES ADS-B for cooperative traffic.</small></div></li>
-            <li data-k="6"><i>06</i><div><b>AR-coated optical windows</b><small>Three 2" Edmund Optics windows seal the front apertures while preserving transmission.</small></div></li>
-          </ol>
+          <div class="pp-subtabs" role="tablist" aria-label="Inside the enclosure">
+            <button type="button" role="tab" id="enc-tab-spec" aria-controls="enc-panel-spec" aria-selected="true">Specifications</button>
+            <button type="button" role="tab" id="enc-tab-range" aria-controls="enc-panel-range" aria-selected="false" tabindex="-1">Ranges</button>
+            <button type="button" role="tab" id="enc-tab-kit" aria-controls="enc-panel-kit" aria-selected="false" tabindex="-1">Kit</button>
+          </div>
+          <div class="pp-subpanel" role="tabpanel" id="enc-panel-spec" aria-labelledby="enc-tab-spec">
+            <p class="pp-mono">Inside the enclosure</p>
+            <ol>
+              <li data-k="1"><i>01</i><div><b>Heat-pipe cooling radiator</b><small>Four copper heat pipes carry Computing Unit heat to an external, fan-assisted finned stack. The housing stays sealed and inference runs continuously.</small></div></li>
+              <li data-k="2"><i>02</i><div><b>Computing Unit</b><small>Runs the SEAQR AI Fusion Engine onboard. 275 TOPS-class, 64GB unified memory. No external compute.</small></div></li>
+              <li data-k="3"><i>03</i><div><b>IR camera</b><small>640×512 radiometric LWIR, 95° lens, 30/60Hz, with low-profile VPC3 interface module.</small></div></li>
+              <li data-k="4"><i>04</i><div><b>ZWO dual optical cameras</b><small>2.8–12mm F1.6 varifocal lens set at integration.</small></div></li>
+              <li data-k="5"><i>05</i><div><b>IMU · GPS · ADS-B</b><small>BNO055 9-axis IMU, 66-channel 10Hz GPS, and 1090ES ADS-B for cooperative traffic.</small></div></li>
+              <li data-k="6"><i>06</i><div><b>AR-coated optical windows</b><small>Three 2" Edmund Optics windows seal the front apertures while preserving transmission.</small></div></li>
+              <li><i>07</i><div><b>Optional 50 TB onboard storage for raw and fused data</b></div></li>
+            </ol>
+          </div>
+          <div class="pp-subpanel" role="tabpanel" id="enc-panel-range" aria-labelledby="enc-tab-range" hidden>
+            <div class="pp-fact">
+              <p class="pp-mono">Range</p>
+              <ul>
+                <li><span>Buoy, person, dolphin in water, etc.</span><b>Up to 500 m</b></li>
+                <li><span>Dinghy, RIB, inflatable</span><b>Up to 3,000 m</b></li>
+                <li><span>Motorboat, sailboat, whale</span><b>Up to 7,000 m</b></li>
+                <li><span>Cargo, Cruise</span><b>Horizon</b></li>
+              </ul>
+            </div>
+          </div>
+          <div class="pp-subpanel" role="tabpanel" id="enc-panel-kit" aria-labelledby="enc-tab-kit" hidden>
+            <div class="pp-fact">
+              <p class="pp-mono">Kit</p>
+              <ul class="is-plain">
+                <li>Power cable Sentry 10 m</li>
+                <li>Data cable Sentry 10 m</li>
+                <li>24/24V DCDC Converter</li>
+                <li>Ethernet Coupler RJ45 (IP68)</li>
+                <li>Spare Fuse</li>
+              </ul>
+              <p class="pp-mono">Kit · vehicle interface</p>
+              <ul class="is-plain">
+                <li>Power cable Sentry 10 m</li>
+                <li>Data cable Sentry 10 m</li>
+                <li>Joystick CAN Bus Vehicle Interface Controller (VICs) + Cable</li>
+                <li>24/24V DCDC Converter</li>
+                <li>Ethernet Coupler RJ45 (IP68)</li>
+                <li>Spare Fuse</li>
+                <li>Shipmodul MiniPlex N2K Ethernet Gateway</li>
+              </ul>
+            </div>
+          </div>
         </aside>
         <div class="pp-m1-benefits">
-          <span class="pp-mono">Key benefits</span>
-          <h3>Why it matters in the field</h3>
-          <ul>
-            <li>Self-contained and field-deployable, with no external compute</li>
-            <li>Multimodal AI fusion at the edge, in real time</li>
-            <li>Sustained performance in a sealed housing through active heat extraction</li>
-            <li>Field of view selectable across 2.8–12mm without changing lenses</li>
-            <li>Non-cooperative (thermal/optical AI) plus cooperative (ADS-B) awareness</li>
-            <li>Ruggedized for vehicle, UAV or tripod mounting</li>
-            <li>Optional 50 TB onboard storage for raw and fused data</li>
+          <span class="pp-mono">Pricing</span>
+          <h3>Unipod</h3>
+          <ul class="pp-unit-price">
+            <li><span>Unit</span><b>$25,000</b></li>
+            <li><span>Software license (yearly)</span><b>$5,000</b></li>
+            <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
           </ul>
         </div>
       </div>
 
       <div class="pp-specline">
-        <div><strong>275 TOPS</strong><span>Onboard edge-AI compute</span></div>
-        <div><strong>640×512</strong><span>Radiometric thermal, 95° FOV</span></div>
+        <div><strong>270 TOPS</strong><span>Onboard edge-AI compute</span><span>Real-time tracking and data accumulation</span></div>
+        <div><strong class="is-fit">95° and 120° FOV</strong><span>Radiometric thermal and visual</span></div>
         <div><strong>2.8–12 mm</strong><span>Varifocal optical, F1.6</span></div>
-        <div><strong>7 subsystems</strong><span>One sealed, time-synced unit</span></div>
+        <div><strong>−10 to 50°</strong><span>Heat-pipe cooling radiator with heater</span></div>
       </div>
-
-      <div class="pp-subsys-head">
-        <h3>Seven subsystems on one power and data bus.</h3>
-        <p>Managed by the onboard Jetson. Hover a subsystem to locate it on the unit above.</p>
-      </div>
-      <div class="pp-subsys">
-        <article class="pp-sub" data-k="2">
-          <header><span class="pp-mono">Compute</span></header>
-          <h4>NVIDIA Jetson AGX Orin</h4>
-          <p>Hosts the AI Fusion Engine for onboard multimodal detection, tracking and identification of aerial targets, with no external processing.</p>
-        </article>
-        <article class="pp-sub" data-k="1">
-          <header><span class="pp-mono">Cooling</span></header>
-          <h4>Heat-pipe radiator</h4>
-          <p>Four copper heat pipes move compute heat to an external fan-assisted stack, so the housing never opens to outside air.</p>
-        </article>
-        <article class="pp-sub" data-k="3">
-          <header><span class="pp-mono">Thermal</span></header>
-          <h4>FLIR Boson+</h4>
-          <p>640×512 radiometric, 95° / 4.9mm lens, 30/60Hz. VPC3 interface for power, video and USB3 control.</p>
-        </article>
-        <article class="pp-sub wide" data-k="4">
-          <header><span class="pp-mono">Optical</span></header>
-          <h4>ZWO dual cameras + varifocal lens</h4>
-          <p>Mono and colour cameras stream USB3 RAW for texture-rich classification alongside thermal. The 2.8–12mm F1.6 lens is set by hand at integration to fix the field of view for the mount and mission. It can't be changed later because it sits behind a sealed window.</p>
-        </article>
-        <article class="pp-sub" data-k="5">
-          <header><span class="pp-mono">Position</span></header>
-          <h4>IMU + GPS</h4>
-          <p>Fused accelerometer, gyroscope and magnetometer data plus 10Hz absolute position give geotagged, navigation-aware tracks.</p>
-        </article>
-        <article class="pp-sub" data-k="5">
-          <header><span class="pp-mono">Traffic</span></header>
-          <h4>ADS-B awareness</h4>
-          <p>Correlates broadcasting aircraft with the AI's own thermal and optical tracks for a fuller above-surface picture.</p>
-        </article>
-        <article class="pp-sub wide" data-k="6">
-          <header><span class="pp-mono">Protection</span></header>
-          <h4>Sealed optical apertures</h4>
-          <p>Three 2" AR-coated Edmund Optics windows cover the thermal and optical fields of view. They protect the sensors without reducing transmission.</p>
-        </article>
-      </div>
-      <p class="pp-note">Specifications reflect the components used to build the Model One unit and are subject to change without notice. The FLIR Boson thermal camera is export-controlled (U.S. Dept. of Commerce); an export license may be required outside the United States.</p>
     </div>
   </section>
 
@@ -229,86 +223,127 @@
       <div class="pp-tier-head">
         <div>
           <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Tier 1 · Multi-pod + acoustic</p>
-          <h2 class="pp-h2">Wider eyes. Passive ears<span class="o">.</span></h2>
-          <p class="pp-subtitle">Model Three video unit · SEAQR Acoustic Sensor</p>
-          <p class="pp-lead">Tier 1 replaces the single box with Model Three: two Jetson modules, two thermal pods and three 12 MP colour cameras. It adds the Acoustic Sensor, which hears the electric drones and FPV aircraft that cameras find hard to pick out at low altitude.</p>
         </div>
         <div class="pp-tier-num" aria-hidden="true">01</div>
       </div>
 
       <!-- Model Three -->
-      <div class="pp-prod">
-        <div class="pp-prod-media">
-          <span class="pp-mono">A · Video</span>
-          <img src="assets/model-three.png" alt="SEAQR SensorKit Model Three" />
-        </div>
+      <div class="pp-prod pp-prod-stack">
         <div>
           <p class="pp-mono pp-prod-tag">A · Video · SEAQR™ SensorKit — Model Three</p>
-          <h3>Dual-compute, triple-optical aerial perception unit.<small>A domed thermal housing above a ribbed triple-camera band, with a dual-Jetson compute bay on articulated legs.</small></h3>
-          <p class="pp-lead">Model Three doubles Model One's compute and widens its view. It adds a second thermal pair and a third optical camera for wider-angle, higher-confidence and more resilient detection, tracking and identification in day, night and poor visibility.</p>
+          <h3>Dual-compute, triple-optical aerial perception unit.<small>A domed thermal housing above a ribbed triple-camera band, with a dual Computing Unit bay on articulated legs.</small></h3>
+          <p class="pp-lead">Multipod doubles Model One's compute and widens its view with a second thermal pair and a third optical camera.</p>
+        </div>
 
-          <div class="pp-kpis">
-            <div><strong>2×</strong><span>Jetson AGX Orin 64GB, distributed and redundant</span></div>
-            <div><strong>4×</strong><span>FLIR Boson 640×512 in two dual pods</span></div>
-            <div><strong>3× 12 MP</strong><span>Basler colour, global shutter, 180 fps</span></div>
-            <div><strong>8 TB</strong><span>Removable onboard storage</span></div>
+        <div class="pp-m1">
+          <div class="pp-m1-stage is-fit">
+            <img src="assets/model-three.png" alt="SEAQR SensorKit Model Three" />
+            <p class="pp-cad-caption pp-mono">Model Three</p>
           </div>
-
-          <dl class="pp-rows">
-            <div><dt>Compute</dt><dd>Two Jetson AGX Orin modules split inference and fusion for more throughput, with a <b>degree of redundancy</b> if one module is busy.</dd></div>
-            <div><dt>Cooling</dt><dd>A shared heat-pipe cooler services both Jetsons and exhausts to an external fan-assisted radiator. The housing stays sealed.</dd></div>
-            <div><dt>Thermal</dt><dd>Four FLIR Boson radiometric cameras, 95° FOV each, in two time-synchronised pods for a <b>wider field of regard</b>.</dd></div>
-            <div><dt>Optical</dt><dd>Three Basler boA4096-180cc CoaXPress cameras (4096×3000) through an 8-port CXP-12 frame grabber give multi-angle colour imaging.</dd></div>
-            <div><dt>Position</dt><dd>9-axis IMU plus <b>dual-antenna GNSS/RTK</b> for survey-grade position and true heading that doesn't depend on the magnetometer.</dd></div>
-            <div><dt>Traffic</dt><dd>1090 MHz ADS-B with a 12 dBi collinear antenna. Cruising aircraft are often identified 200–400 km out, long before any camera can resolve them.</dd></div>
-            <div><dt>Links</dt><dd>Quectel RM520N-GL 5G/LTE backhaul for tracks and live video on demand, plus 433 MHz LoRa between nodes.</dd></div>
-          </dl>
-
-          <div class="pp-range">
-            <span class="pp-mono">Thermal detection range · 3 m × 3 m object</span>
-            <div class="pp-range-row"><span>3×3 px</span><i style="--w:33%"></i><span>~293 m</span></div>
-            <div class="pp-range-row"><span>2×2 px</span><i style="--w:50%"></i><span>~440 m</span></div>
-            <div class="pp-range-row"><span>1×1 px</span><i style="--w:100%"></i><span>~879 m</span></div>
-            <p>Geometric limits from a pinhole model (95° FOV, 640 px). 3×3 px is the practical "shape present" baseline. Field performance also depends on thermal contrast and atmosphere.</p>
+          <aside class="pp-cad-legend is-static">
+            <div class="pp-subtabs is-two" role="tablist" aria-label="Model Three">
+              <button type="button" role="tab" id="m3-tab-spec" aria-controls="m3-panel-spec" aria-selected="true">Specifications</button>
+              <button type="button" role="tab" id="m3-tab-range" aria-controls="m3-panel-range" aria-selected="false" tabindex="-1">Ranges</button>
+            </div>
+            <div class="pp-subpanel" role="tabpanel" id="m3-panel-spec" aria-labelledby="m3-tab-spec">
+              <p class="pp-mono">Inside the unit</p>
+              <ol>
+                <li><i>01</i><div><b>Compute</b><small>Two Computing Units split inference and fusion for more throughput, with a degree of redundancy if one module is busy.</small></div></li>
+                <li><i>02</i><div><b>Cooling</b><small>A shared heat-pipe cooler services both Computing Units and exhausts to an external fan-assisted radiator. The housing stays sealed.</small></div></li>
+                <li><i>03</i><div><b>Thermal</b><small>Four radiometric IR cameras, 95° FOV each, in two time-synchronised pods for a wider field of regard.</small></div></li>
+                <li><i>04</i><div><b>Optical</b><small>Three Basler boA4096-180cc CoaXPress cameras (4096×3000) through an 8-port CXP-12 frame grabber give multi-angle colour imaging.</small></div></li>
+                <li><i>05</i><div><b>Position</b><small>9-axis IMU plus dual-antenna GNSS/RTK for survey-grade position and true heading that doesn't depend on the magnetometer.</small></div></li>
+                <li><i>06</i><div><b>Traffic</b><small>1090 MHz ADS-B with a 12 dBi collinear antenna. Cruising aircraft are often identified 200–400 km out, long before any camera can resolve them.</small></div></li>
+                <li><i>07</i><div><b>Links</b><small>Quectel RM520N-GL 5G/LTE backhaul for tracks and live video on demand, plus 433 MHz LoRa between nodes.</small></div></li>
+              </ol>
+            </div>
+            <div class="pp-subpanel" role="tabpanel" id="m3-panel-range" aria-labelledby="m3-tab-range" hidden>
+              <div class="pp-fact">
+                <p class="pp-mono">Thermal detection range · 3 m × 3 m object</p>
+                <ul>
+                  <li><span>3×3 px</span><b>~293 m</b></li>
+                  <li><span>2×2 px</span><b>~440 m</b></li>
+                  <li><span>1×1 px</span><b>~879 m</b></li>
+                </ul>
+              </div>
+              <p class="pp-fine">Geometric limits from a pinhole model (95° FOV, 640 px). 3×3 px is the practical "shape present" baseline. Field performance also depends on thermal contrast and atmosphere.</p>
+            </div>
+          </aside>
+          <div class="pp-m1-benefits">
+            <span class="pp-mono">Pricing</span>
+            <h3>Multipod</h3>
+            <ul class="pp-unit-price">
+              <li><span>Unit</span><b>$25,000</b></li>
+              <li><span>Software license (yearly)</span><b>$5,000</b></li>
+              <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
+            </ul>
           </div>
+        </div>
+
+        <div class="pp-specline">
+          <div><strong>2×</strong><span>Computing Unit, distributed and redundant</span></div>
+          <div><strong>4×</strong><span>IR camera 640×512 in two dual pods</span></div>
+          <div><strong>3× 12 MP</strong><span>Basler colour, global shutter, 180 fps</span></div>
+          <div><strong>8 TB</strong><span>Removable onboard storage</span></div>
         </div>
       </div>
 
       <!-- Acoustic -->
-      <div class="pp-prod">
-        <div class="pp-prod-media is-acoustic">
-          <span class="pp-mono">B · Acoustic</span>
-          <img src="assets/acoustic-sensor.png" alt="SEAQR Acoustic Sensor on a tripod mast" />
-        </div>
+      <div class="pp-prod pp-prod-stack">
         <div>
           <p class="pp-mono pp-prod-tag">B · Acoustic · Passive · SEAQR™ Acoustic Sensor</p>
           <h3>Passive detection and bearing of low-signature aerial targets.<small>A tripod-mounted tetrahedral microphone array with parabolic collectors, lateral arms and an IP65 enclosure.</small></h3>
           <p class="pp-lead">Four high-sensitivity microphones give azimuth and elevation to electric drones and FPV aircraft from a single unit. Two units on a known baseline triangulate a position. It emits nothing.</p>
-
-          <div class="pp-kpis">
-            <div><strong>4 mics</strong><span>Tetrahedral 3D array, 20 Hz–20 kHz</span></div>
-            <div><strong>&lt; 3°</strong><span>Bearing, azimuth and elevation</span></div>
-            <div><strong>&lt; 700 m</strong><span>For FPV drones</span></div>
-            <div><strong>0 RF</strong><span>Fully passive, no emissions</span></div>
-          </div>
-
-          <div class="pp-caps">
-            <div><span class="pp-mono">01</span><h5>Single-unit bearing</h5><p>Azimuth and elevation to a target from one deployed post, to within 3°.</p></div>
-            <div><span class="pp-mono">02</span><h5>Two-sensor triangulation</h5><p>Two units at a known baseline combine bearing lines into near-real-time position estimates.</p></div>
-            <div><span class="pp-mono">03</span><h5>Electric drone &amp; FPV focus</h5><p>On-device ML tuned to small electric UAS at low altitude, where radar coverage is often limited.</p></div>
-            <div><span class="pp-mono">04</span><h5>Silent layer</h5><p>No radar, no RF transmissions. Complements existing EW and radar layers.</p></div>
-          </div>
-
-          <dl class="pp-rows">
-            <div><dt>Processing</dt><dd>NVIDIA Jetson Nano, on-device ML inference.</dd></div>
-            <div><dt>Links</dt><dd>U-blox LTE Cat 1 cellular, multi-constellation GNSS and optional 433 MHz LoRa. C2 integration available.</dd></div>
-            <div><dt>Power</dt><dd>AC 100–240 V or 5 V DC, up to 25 W, with 4× 18650 backup battery. Optional PoE+.</dd></div>
-            <div><dt>Field</dt><dd>IP65 enclosure, windscreens on all capsules, operates −30 °C to +50 °C. Tripod or fixed install.</dd></div>
-          </dl>
-
-          <div class="pp-output"><span class="pp-mono">Reports</span><span>Target type</span><span>Bearing</span><span>Confidence</span><span>Speed estimate</span><span>Timestamp</span></div>
-          <p class="pp-proto">Working prototype, currently in field testing. Specifications subject to change.</p>
         </div>
+
+        <div class="pp-m1">
+          <div class="pp-m1-stage is-fit">
+            <img src="assets/acoustic-sensor.png" alt="SEAQR Acoustic Sensor on a tripod mast" />
+            <p class="pp-cad-caption pp-mono">Acoustic Sensor</p>
+          </div>
+          <aside class="pp-cad-legend is-static">
+            <div class="pp-subtabs is-two" role="tablist" aria-label="Acoustic Sensor">
+              <button type="button" role="tab" id="ac-tab-spec" aria-controls="ac-panel-spec" aria-selected="true">Specifications</button>
+              <button type="button" role="tab" id="ac-tab-range" aria-controls="ac-panel-range" aria-selected="false" tabindex="-1">Ranges</button>
+            </div>
+            <div class="pp-subpanel" role="tabpanel" id="ac-panel-spec" aria-labelledby="ac-tab-spec">
+              <p class="pp-mono">The sensor</p>
+              <ol>
+                <li><i>01</i><div><b>Processing</b><small>Computing Unit, on-device ML inference.</small></div></li>
+                <li><i>02</i><div><b>Links</b><small>U-blox LTE Cat 1 cellular, multi-constellation GNSS and optional 433 MHz LoRa. C2 integration available.</small></div></li>
+                <li><i>03</i><div><b>Power</b><small>AC 100–240 V or 5 V DC, up to 25 W, with 4× 18650 backup battery. Optional PoE+.</small></div></li>
+                <li><i>04</i><div><b>Field</b><small>IP65 enclosure, windscreens on all capsules, operates −30 °C to +50 °C. Tripod or fixed install.</small></div></li>
+              </ol>
+              <p class="pp-mono is-follow">Key Features</p>
+              <ol class="is-open">
+                <li><i>01</i><div><b>Single-unit bearing</b><small>Azimuth and elevation to a target from one deployed post, to within 0.5° - 2°.</small></div></li>
+                <li><i>02</i><div><b>Two-sensor triangulation</b><small>Two units at a known baseline combine bearing lines into near-real-time position estimates.</small></div></li>
+                <li><i>03</i><div><b>Electric drone &amp; FPV focus</b><small>On-device ML tuned to small electric UAS at low altitude, where radar coverage is often limited.</small></div></li>
+                <li><i>04</i><div><b>Silent layer</b><small>No radar, no RF transmissions. Complements existing EW and radar layers.</small></div></li>
+              </ol>
+            </div>
+          </aside>
+          <div class="pp-m1-benefits">
+            <span class="pp-mono">Acoustic</span>
+            <h3>This sensor</h3>
+            <ul>
+              <li>Tetrahedral 3D microphone array</li>
+              <li>Bearing in azimuth and elevation</li>
+              <li>Tuned to electric drones and FPV</li>
+              <li>Fully passive, no emissions</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pp-specline">
+          <div><strong>4 mics</strong><span>Tetrahedral 3D array, 20 Hz–20 kHz</span></div>
+          <div><strong>&lt; 3°</strong><span>Bearing, azimuth and elevation</span></div>
+          <div><strong>&lt; 700 m</strong><span>For FPV drones</span></div>
+          <div><strong>0 RF</strong><span>Fully passive, no emissions</span></div>
+        </div>
+
+        <div class="pp-output"><span class="pp-mono">Reports</span><span>Target type</span><span>Bearing</span><span>Confidence</span><span>Speed estimate</span><span>Timestamp</span></div>
+        <p class="pp-proto">Working prototype, currently in field testing. Specifications subject to change.</p>
       </div>
     </div>
   </section>
@@ -330,10 +365,9 @@
         <div class="pp-photo" style="aspect-ratio:4/4.3"><img src="assets/Three-Device Sensor Suite.png" alt="Model Three, acoustic sensor, and radar node" /></div>
         <div>
           <div class="pp-layers">
-            <div class="pp-layer"><span class="pp-mono">A</span><div><h4>Model Three video</h4><p>Four thermal and three colour cameras for day-and-night identification, plus ADS-B for cooperative traffic.</p></div><em>From Tier 1</em></div>
+            <div class="pp-layer"><span class="pp-mono">A</span><div><h4>Multipod with Visual Sensors</h4><p>Four thermal and three colour cameras for day-and-night identification, plus ADS-B for cooperative traffic.</p></div><em>From Tier 1</em></div>
             <div class="pp-layer"><span class="pp-mono">B</span><div><h4>Acoustic Sensor</h4><p>Passive bearing and two-post position for electric drones and FPV at low altitude.</p></div><em>From Tier 1</em></div>
-            <div class="pp-layer"><span class="pp-mono">C</span><div><h4>Passive radar</h4><p>AISAR P360 nodes hear a drone and its pilot by their radio links, out to about 20 km depending on the link, with 360° coverage and no emission.</p></div><em class="new">New</em></div>
-            <div class="pp-layer"><span class="pp-mono">D</span><div><h4>Close-in active radar</h4><p>Follows radio-silent and fibre-optic FPV in 3D once they're near the site.</p></div><em class="new">New</em></div>
+            <div class="pp-layer"><span class="pp-mono">C</span><div><h4>Passive radar</h4><p>A unit hears a drone and its pilot by their radio links and detects small objects out to about 20 km, with 360° coverage and no emission.</p></div><em class="new">New</em></div>
           </div>
           <div class="pp-fused light"><span class="dot" aria-hidden="true"></span><p><b>One fused track per target.</b> Type, bearing, position, confidence and time, delivered to the operator.</p></div>
         </div>
@@ -404,16 +438,16 @@
         <div>Model Three</div>
 
         <div class="k">Compute</div>
-        <div>1× Jetson AGX Orin</div>
-        <div>2× Jetson AGX Orin</div>
-        <div>2× Jetson AGX Orin</div>
-        <div>2× Jetson AGX Orin</div>
+        <div>1× Computing Unit</div>
+        <div>2× Computing Unit</div>
+        <div>2× Computing Unit</div>
+        <div>2× Computing Unit</div>
 
         <div class="k">Thermal</div>
-        <div>1× FLIR Boson+</div>
-        <div>4× FLIR Boson, two pods</div>
-        <div>4× FLIR Boson, two pods</div>
-        <div>4× FLIR Boson, two pods</div>
+        <div>1× IR camera</div>
+        <div>4× IR camera, two pods</div>
+        <div>4× IR camera, two pods</div>
+        <div>4× IR camera, two pods</div>
 
         <div class="k">Optical</div>
         <div>ZWO mono + colour</div>
@@ -450,6 +484,12 @@
         <div>Fused tracks + acoustic bearings</div>
         <div>One fused track per target</div>
         <div>Tracks handed to interceptors</div>
+
+        <div class="k">Software license</div>
+        <div>$5,000 / year</div>
+        <div>$5,000 / year</div>
+        <div>$5,000 / year</div>
+        <div>$5,000 / year</div>
       </div>
     </div>
   </section>
@@ -506,7 +546,7 @@
   <script>
     (function () {
       var hots = document.querySelectorAll(".pp-hot");
-      var items = document.querySelectorAll(".pp-cad-legend li");
+      var items = document.querySelectorAll(".pp-cad-legend ol li");
       var subs = document.querySelectorAll(".pp-sub");
       function setK(k) {
         hots.forEach(function (h) { h.classList.toggle("is-on", h.dataset.k === k); });
@@ -517,12 +557,51 @@
         h.addEventListener("mouseenter", function () { setK(h.dataset.k); });
         h.addEventListener("click", function () { setK(h.dataset.k); });
       });
+      function openStatic(item) {
+        [].forEach.call(item.parentNode.children, function (li) {
+          li.classList.toggle("is-on", li === item);
+        });
+      }
       [].forEach.call(items, function (i) {
-        i.addEventListener("mouseenter", function () { setK(i.dataset.k); });
-        i.addEventListener("click", function () { setK(i.dataset.k); });
+        i.addEventListener("mouseenter", function () {
+          if (i.dataset.k) setK(i.dataset.k);
+          else if (i.closest(".pp-cad-legend.is-static")) openStatic(i);
+        });
+        i.addEventListener("click", function () {
+          if (i.dataset.k) setK(i.dataset.k);
+          else if (i.closest(".pp-cad-legend.is-static")) openStatic(i);
+        });
       });
-      [].forEach.call(subs, function (s) { s.addEventListener("mouseenter", function () { setK(s.dataset.k); }); });
+      [].forEach.call(subs, function (s) {
+        s.addEventListener("mouseenter", function () { if (s.dataset.k) setK(s.dataset.k); });
+      });
       setK("2");
+
+      var encTabs = document.querySelectorAll(".pp-subtabs [role='tab']");
+      function selectEnc(tab) {
+        var group = tab.parentNode.querySelectorAll("[role='tab']");
+        [].forEach.call(group, function (t) {
+          var on = t === tab;
+          t.setAttribute("aria-selected", on ? "true" : "false");
+          t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute("aria-controls"));
+          if (panel) panel.hidden = !on;
+        });
+      }
+      encTabs.forEach(function (tab) {
+        tab.addEventListener("click", function () { selectEnc(tab); });
+        tab.addEventListener("keydown", function (e) {
+          var group = tab.parentNode.querySelectorAll("[role='tab']");
+          var i = Array.prototype.indexOf.call(group, tab);
+          var next = null;
+          if (e.key === "ArrowRight") next = group[(i + 1) % group.length];
+          if (e.key === "ArrowLeft") next = group[(i - 1 + group.length) % group.length];
+          if (!next) return;
+          e.preventDefault();
+          selectEnc(next);
+          next.focus();
+        });
+      });
 
       var links = document.querySelectorAll(".pp-subnav nav a");
       var ids = ["overview", "tier-0", "tier-1", "tier-2", "tier-3", "compare"];
