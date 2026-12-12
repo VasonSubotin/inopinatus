@@ -608,3 +608,57 @@
 @media (max-width: 640px) {
   .pp-subnav .pp-cta { display: none; }
 }
+
+
+/* ---------- Get a quote ---------- */
+.pp-quote-cta { margin-top: 22px; }
+.pp-quote-cta .button { width: 100%; cursor: pointer; }
+.pp-quote-cta p { margin-top: 12px; font-size: 13px; line-height: 1.45; color: var(--text-muted); }
+.pp-dark .pp-quote-cta p { color: #9fb0bd; }
+
+.pp-quote { position: fixed; inset: 0; margin: auto; height: fit-content; border: 0; padding: 0; width: min(640px, calc(100vw - 32px)); max-height: calc(100vh - 32px); background: #fff; color: var(--text-dark); }
+.pp-quote::backdrop { background: rgba(5, 22, 33, 0.72); backdrop-filter: blur(3px); }
+.pp-quote-form { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; padding: 36px 36px 32px; }
+.pp-quote-eyebrow, .pp-quote h3, .pp-quote-full { grid-column: 1 / -1; }
+.pp-quote-eyebrow { color: var(--blue); font-family: var(--mono); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; display: flex; align-items: center; gap: 10px; }
+.pp-quote h3 { font-size: 30px; font-weight: 500; letter-spacing: -0.03em; margin: -6px 0 6px; }
+.pp-quote h3 .o { color: var(--orange); }
+.pp-quote label { display: flex; flex-direction: column; gap: 6px; font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--text-muted); }
+.pp-quote input, .pp-quote select, .pp-quote textarea {
+  font: 15px/1.4 var(--hel); color: var(--text-dark); background: var(--bg-light);
+  border: 1px solid transparent; border-radius: 0; padding: 12px 14px; text-transform: none; letter-spacing: 0;
+}
+.pp-quote input:focus, .pp-quote select:focus, .pp-quote textarea:focus { outline: none; border-color: var(--blue); background: #fff; }
+.pp-quote input[readonly] { background: #e9eef3; color: var(--navy); font-weight: 500; }
+.pp-quote textarea { resize: vertical; }
+.pp-quote label.pp-quote-check { flex-direction: row; align-items: center; gap: 10px; font-family: var(--hel); font-size: 14px; text-transform: none; letter-spacing: 0; color: var(--text-dark); }
+.pp-quote-check input { width: 18px; height: 18px; accent-color: var(--orange); }
+.pp-quote-hp { position: absolute; left: -9999px; }
+.pp-quote-note { font-size: 12px; color: var(--text-muted); margin-top: -4px; }
+.pp-quote-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.pp-quote-actions .button { cursor: pointer; }
+.pp-quote-actions .button:disabled { opacity: .6; cursor: wait; }
+.pp-quote-status { font-size: 14px; color: var(--text-muted); }
+.pp-quote-status.is-ok { color: #15803d; }
+.pp-quote-status.is-err { color: #c2410c; }
+.pp-quote-x { position: absolute; top: 14px; right: 16px; width: 36px; height: 36px; border: 0; background: none; font-size: 28px; line-height: 1; color: var(--text-muted); cursor: pointer; }
+.pp-quote-x:hover { color: var(--navy); }
+@media (max-width: 600px) {
+  .pp-quote-form { grid-template-columns: 1fr; padding: 28px 22px 24px; }
+}
+
+/* Acoustic sensor: image at 2/3 size, key features in the right column */
+.pp-m1.pp-m1-acoustic { grid-template-columns: 0.595fr 1fr 1fr; }
+.pp-m1-acoustic .pp-m1-stage.is-fit { min-height: 360px; }
+@media (max-width: 1000px) { .pp-m1.pp-m1-acoustic { grid-template-columns: 1fr; } }
+.pp-m1-benefits ol.pp-keyfeat li { display: flex; gap: 14px; padding: 14px 0; }
+.pp-m1-benefits ol.pp-keyfeat li::before { display: none; }
+.pp-keyfeat i { font-style: normal; font-family: var(--mono); font-size: 11px; color: var(--orange); padding-top: 3px; }
+.pp-keyfeat b { display: block; font-weight: 500; font-size: 15px; }
+.pp-keyfeat small { display: block; margin-top: 4px; font-size: 13px; line-height: 1.45; color: var(--text-muted); }
+.pp-dark .pp-keyfeat b { color: #fff; }
+.pp-dark .pp-keyfeat small { color: #9fb0bd; }
+
+.pp-quote-cta.is-inline { margin-top: 28px; display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+.pp-quote-cta.is-inline .button { width: auto; min-width: 240px; }
+.pp-quote-cta.is-inline p { margin-top: 0; max-width: 300px; }

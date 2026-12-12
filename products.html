@@ -205,6 +205,10 @@
             <li><span>Software license (yearly)</span><b>$5,000</b></li>
             <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
           </ul>
+          <div class="pp-quote-cta">
+            <button type="button" class="button orange-button" data-quote="Tier 0 · SensorKit Model One (Unipod)">Get a quote <span aria-hidden="true">↗</span></button>
+            <p>Tell us about your site. We'll reply with pricing, lead time and integration options.</p>
+          </div>
         </div>
       </div>
 
@@ -277,6 +281,10 @@
               <li><span>Software license (yearly)</span><b>$5,000</b></li>
               <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
             </ul>
+            <div class="pp-quote-cta">
+              <button type="button" class="button orange-button" data-quote="Tier 1 · SEAQR Multipod">Get a quote <span aria-hidden="true">↗</span></button>
+              <p>Tell us about your site. We'll reply with pricing, lead time and integration options.</p>
+            </div>
           </div>
         </div>
 
@@ -296,7 +304,7 @@
           <p class="pp-lead">Four high-sensitivity microphones give azimuth and elevation to electric drones and FPV aircraft from a single unit. Two units on a known baseline triangulate a position. It emits nothing.</p>
         </div>
 
-        <div class="pp-m1">
+        <div class="pp-m1 pp-m1-acoustic">
           <div class="pp-m1-stage is-fit">
             <img src="assets/acoustic-sensor.png" alt="SEAQR Acoustic Sensor on a tripod mast" />
             <p class="pp-cad-caption pp-mono">Acoustic Sensor</p>
@@ -314,24 +322,20 @@
                 <li><i>03</i><div><b>Power</b><small>AC 100–240 V or 5 V DC, up to 25 W, with 4× 18650 backup battery. Optional PoE+.</small></div></li>
                 <li><i>04</i><div><b>Field</b><small>IP65 enclosure, windscreens on all capsules, operates −30 °C to +50 °C. Tripod or fixed install.</small></div></li>
               </ol>
-              <p class="pp-mono is-follow">Key Features</p>
-              <ol class="is-open">
-                <li><i>01</i><div><b>Single-unit bearing</b><small>Azimuth and elevation to a target from one deployed post, to within 0.5° - 2°.</small></div></li>
-                <li><i>02</i><div><b>Two-sensor triangulation</b><small>Two units at a known baseline combine bearing lines into near-real-time position estimates.</small></div></li>
-                <li><i>03</i><div><b>Electric drone &amp; FPV focus</b><small>On-device ML tuned to small electric UAS at low altitude, where radar coverage is often limited.</small></div></li>
-                <li><i>04</i><div><b>Silent layer</b><small>No radar, no RF transmissions. Complements existing EW and radar layers.</small></div></li>
-              </ol>
             </div>
           </aside>
           <div class="pp-m1-benefits">
-            <span class="pp-mono">Acoustic</span>
-            <h3>This sensor</h3>
-            <ul>
-              <li>Tetrahedral 3D microphone array</li>
-              <li>Bearing in azimuth and elevation</li>
-              <li>Tuned to electric drones and FPV</li>
-              <li>Fully passive, no emissions</li>
-            </ul>
+            <span class="pp-mono">Acoustic Key features</span>
+            <ol class="pp-keyfeat">
+              <li><i>01</i><div><b>Single-unit bearing</b><small>Azimuth and elevation to a target from one deployed post, to within 0.5° - 2°.</small></div></li>
+                <li><i>02</i><div><b>Two-sensor triangulation</b><small>Two units at a known baseline combine bearing lines into near-real-time position estimates.</small></div></li>
+                <li><i>03</i><div><b>Electric drone &amp; FPV focus</b><small>On-device ML tuned to small electric UAS at low altitude, where radar coverage is often limited.</small></div></li>
+                <li><i>04</i><div><b>Silent layer</b><small>No radar, no RF transmissions. Complements existing EW and radar layers.</small></div></li>
+            </ol>
+            <div class="pp-quote-cta">
+              <button type="button" class="button orange-button" data-quote="Tier 1 · SEAQR Acoustic Sensor">Get a quote <span aria-hidden="true">↗</span></button>
+              <p>Tell us about your site. We'll reply with pricing, lead time and integration options.</p>
+            </div>
           </div>
         </div>
 
@@ -370,6 +374,10 @@
             <div class="pp-layer"><span class="pp-mono">C</span><div><h4>Passive radar</h4><p>A unit hears a drone and its pilot by their radio links and detects small objects out to about 20 km, with 360° coverage and no emission.</p></div><em class="new">New</em></div>
           </div>
           <div class="pp-fused light"><span class="dot" aria-hidden="true"></span><p><b>One fused track per target.</b> Type, bearing, position, confidence and time, delivered to the operator.</p></div>
+          <div class="pp-quote-cta is-inline">
+            <button type="button" class="button orange-button" data-quote="Tier 2 · Connected site (Multipod + acoustic + radar)">Get a quote <span aria-hidden="true">↗</span></button>
+            <p>Integration is scoped to your site. Tell us about it and we'll reply with a proposal.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -409,6 +417,9 @@
                 <li>Engagement decisions and effectors</li>
                 <li>Integration scoped to that site</li>
               </ul>
+              <div class="pp-quote-cta">
+                <button type="button" class="button orange-button" data-quote="Tier 3 · Detect, track, and hand off">Get a quote <span aria-hidden="true">↗</span></button>
+              </div>
             </div>
           </div>
           <div class="pp-flow">
@@ -508,6 +519,49 @@
       </div>
     </div>
   </section>
+
+  <!-- QUOTE REQUEST (Web3Forms) -->
+  <dialog class="pp-quote" id="quote-dialog" aria-labelledby="quote-title">
+    <form class="pp-quote-form" id="quote-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <button type="button" class="pp-quote-x" data-quote-close aria-label="Close">×</button>
+      <p class="pp-mono pp-quote-eyebrow"><span class="orange-line" aria-hidden="true"></span> Request a quote</p>
+      <h3 id="quote-title">Get a quote<span class="o">.</span></h3>
+
+      <!-- Paste your Web3Forms access key below -->
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+      <input type="hidden" name="subject" value="New quote request — SEAQR website" />
+      <input type="hidden" name="from_name" value="SEAQR website" />
+      <input type="checkbox" name="botcheck" class="pp-quote-hp" tabindex="-1" autocomplete="off" />
+
+      <label class="pp-quote-full">Product
+        <input type="text" name="product" id="quote-product" readonly />
+      </label>
+      <label>Name *<input type="text" name="name" required autocomplete="name" /></label>
+      <label>Organisation *<input type="text" name="organisation" required autocomplete="organization" /></label>
+      <label>Work email *<input type="email" name="email" required autocomplete="email" /></label>
+      <label>Country<input type="text" name="country" autocomplete="country-name" /></label>
+      <label>Use
+        <select name="domain">
+          <option value="">Select…</option>
+          <option>Defence &amp; security</option>
+          <option>Critical infrastructure</option>
+          <option>Scientific research</option>
+          <option>Maritime / vessel</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Quantity<input type="number" name="quantity" min="1" value="1" /></label>
+      <label class="pp-quote-check pp-quote-full"><input type="checkbox" name="storage_50tb" value="Yes" /> Add optional 50 TB onboard storage</label>
+      <label class="pp-quote-full">Message
+        <textarea name="message" rows="4" placeholder="Site, timeline, anything we should know"></textarea>
+      </label>
+      <p class="pp-quote-note pp-quote-full">Please don't include classified or sensitive information.</p>
+      <div class="pp-quote-actions pp-quote-full">
+        <button type="submit" class="button orange-button">Send request <span aria-hidden="true">↗</span></button>
+        <span class="pp-quote-status" id="quote-status" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </dialog>
 
   <footer class="site-footer">
     <div class="container">
@@ -615,6 +669,37 @@
       }
       window.addEventListener("scroll", spy, { passive: true });
       spy();
+    })();
+  </script>
+  <script>
+    (function () {
+      var dlg = document.getElementById("quote-dialog");
+      var form = document.getElementById("quote-form");
+      var status = document.getElementById("quote-status");
+      if (!dlg || !form) return;
+      document.querySelectorAll("[data-quote]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          document.getElementById("quote-product").value = btn.dataset.quote;
+          status.textContent = ""; status.className = "pp-quote-status";
+          dlg.showModal();
+        });
+      });
+      dlg.querySelectorAll("[data-quote-close]").forEach(function (b) { b.addEventListener("click", function () { dlg.close(); }); });
+      dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!form.checkValidity()) { form.reportValidity(); return; }
+        var submit = form.querySelector('[type="submit"]');
+        submit.disabled = true; status.className = "pp-quote-status"; status.textContent = "Sending…";
+        fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            if (d.success) { status.classList.add("is-ok"); status.textContent = "Thank you. We'll be in touch shortly."; form.reset(); }
+            else { throw new Error(d.message); }
+          })
+          .catch(function () { status.classList.add("is-err"); status.innerHTML = 'Something went wrong. Please email <a href="mailto:info@seaqr.org">info@seaqr.org</a>.'; })
+          .finally(function () { submit.disabled = false; });
+      });
     })();
   </script>
 </body>
