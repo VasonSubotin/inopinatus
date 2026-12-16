@@ -444,18 +444,17 @@
     </div>
   </section>
 
-  <!-- QUOTE REQUEST (Web3Forms) -->
+  <!-- QUOTE REQUEST (FormSubmit — free, no account; first send must be confirmed from andriylfedorenko@gmail.com) -->
   <dialog class="pp-quote" id="quote-dialog" aria-labelledby="quote-title">
-    <form class="pp-quote-form" id="quote-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+    <form class="pp-quote-form" id="quote-form" action="https://formsubmit.co/ajax/andriylfedorenko@gmail.com" method="POST" novalidate>
       <button type="button" class="pp-quote-x" data-quote-close aria-label="Close">×</button>
       <p class="pp-mono pp-quote-eyebrow"><span class="orange-line" aria-hidden="true"></span> Request a quote</p>
       <h3 id="quote-title">Get a quote<span class="o">.</span></h3>
 
-      <!-- Paste your Web3Forms access key below -->
-      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
-      <input type="hidden" name="subject" value="New quote request — SEAQR website" />
-      <input type="hidden" name="from_name" value="SEAQR website" />
-      <input type="checkbox" name="botcheck" class="pp-quote-hp" tabindex="-1" autocomplete="off" />
+      <input type="hidden" name="_subject" value="New quote request — SEAQR website" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="hidden" name="_captcha" value="false" />
+      <input type="text" name="_honey" class="pp-quote-hp" tabindex="-1" autocomplete="off" />
 
       <label class="pp-quote-full">Product
         <input type="text" name="product" id="quote-product" readonly />
@@ -615,13 +614,15 @@
         if (!form.checkValidity()) { form.reportValidity(); return; }
         var submit = form.querySelector('[type="submit"]');
         submit.disabled = true; status.className = "pp-quote-status"; status.textContent = "Sending…";
-        fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+        var data = {};
+        new FormData(form).forEach(function (v, k) { data[k] = v; });
+        fetch(form.action, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) })
           .then(function (r) { return r.json(); })
           .then(function (d) {
-            if (d.success) { status.classList.add("is-ok"); status.textContent = "Thank you. We'll be in touch shortly."; form.reset(); }
+            if (d.success === true || d.success === "true") { status.classList.add("is-ok"); status.textContent = "Thank you. We'll be in touch shortly."; form.reset(); }
             else { throw new Error(d.message); }
           })
-          .catch(function () { status.classList.add("is-err"); status.innerHTML = 'Something went wrong. Please email <a href="mailto:info@seaqr.org">info@seaqr.org</a>.'; })
+          .catch(function () { status.classList.add("is-err"); status.textContent = "Something went wrong. Please try again."; })
           .finally(function () { submit.disabled = false; });
       });
     })();
