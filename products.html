@@ -67,7 +67,6 @@
         <a href="#tier-1" data-spy="tier-1"><span class="pp-mono">T1</span><span class="lbl">Multi-pod</span></a>
         <a href="#tier-2" data-spy="tier-2"><span class="pp-mono">T2</span><span class="lbl">Radar</span></a>
         <a href="#tier-3" data-spy="tier-3"><span class="pp-mono">T3</span><span class="lbl">Interceptor</span></a>
-        <a href="#compare" data-spy="compare"><span class="pp-mono">≡</span><span class="lbl">Compare</span></a>
       </nav>
       <a class="pp-cta" href="mailto:info@seaqr.org">Scope a system <span aria-hidden="true">↗</span></a>
     </div>
@@ -155,10 +154,10 @@
             <p class="pp-mono">Inside the enclosure</p>
             <ol>
               <li data-k="1"><i>01</i><div><b>Heat-pipe cooling radiator</b><small>Four copper heat pipes carry Computing Unit heat to an external, fan-assisted finned stack. The housing stays sealed and inference runs continuously.</small></div></li>
-              <li data-k="2"><i>02</i><div><b>Computing Unit</b><small>Runs the SEAQR AI Fusion Engine onboard. 275 TOPS-class, 64GB unified memory. No external compute.</small></div></li>
-              <li data-k="3"><i>03</i><div><b>IR camera</b><small>640×512 radiometric LWIR, 95° lens, 30/60Hz, with low-profile VPC3 interface module.</small></div></li>
+              <li data-k="2"><i>02</i><div><b>Computing Unit</b><small>Runs the SEAQR AI Fusion Engine onboard. High TOPS-class, large unified memory. No external compute.</small></div></li>
+              <li data-k="3"><i>03</i><div><b>IR camera</b><small>Radiometric LWIR, 90° lens, 30/60Hz, with low-profile VPC3 interface module.</small></div></li>
               <li data-k="4"><i>04</i><div><b>ZWO dual optical cameras</b><small>2.8–12mm F1.6 varifocal lens set at integration.</small></div></li>
-              <li data-k="5"><i>05</i><div><b>IMU · GPS · ADS-B</b><small>BNO055 9-axis IMU, 66-channel 10Hz GPS, and 1090ES ADS-B for cooperative traffic.</small></div></li>
+              <li data-k="5"><i>05</i><div><b>IMU · GPS · ADS-B</b><small>9-axis IMU, 66-channel 10Hz GPS, and ADS-B for cooperative traffic.</small></div></li>
               <li data-k="6"><i>06</i><div><b>AR-coated optical windows</b><small>Three 2" Edmund Optics windows seal the front apertures while preserving transmission.</small></div></li>
               <li><i>07</i><div><b>Optional 50 TB onboard storage for raw and fused data</b></div></li>
             </ol>
@@ -198,13 +197,13 @@
           </div>
         </aside>
         <div class="pp-m1-benefits">
-          <span class="pp-mono">Pricing</span>
-          <h3>Unipod</h3>
-          <ul class="pp-unit-price">
-            <li><span>Unit</span><b>$25,000</b></li>
-            <li><span>Software license (yearly)</span><b>$5,000</b></li>
-            <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
-          </ul>
+          <span class="pp-mono">Key Features</span>
+          <ol class="pp-keyfeat">
+            <li><i>01</i><div><b>Onboard fusion</b><small>The SEAQR AI Fusion Engine runs in the sealed unit. No external compute.</small></div></li>
+            <li><i>02</i><div><b>Thermal and optical</b><small>Radiometric LWIR and dual cameras, synchronised, for day, night, and poor visibility.</small></div></li>
+            <li><i>03</i><div><b>Position and traffic</b><small>IMU, GPS, and ADS-B add geotagged tracks and cooperative aircraft.</small></div></li>
+            <li><i>04</i><div><b>Sealed for the field</b><small>Heat-pipe cooling and AR-coated windows. Vehicle, UAV, or tripod mount.</small></div></li>
+          </ol>
           <div class="pp-quote-cta">
             <button type="button" class="button orange-button" data-quote="Tier 0 · SensorKit Model One (Unipod)">Get a quote <span aria-hidden="true">↗</span></button>
             <p>Tell us about your site. We'll reply with pricing, lead time and integration options.</p>
@@ -214,7 +213,7 @@
 
       <div class="pp-specline">
         <div><strong>270 TOPS</strong><span>Onboard edge-AI compute</span><span>Real-time tracking and data accumulation</span></div>
-        <div><strong class="is-fit">95° and 120° FOV</strong><span>Radiometric thermal and visual</span></div>
+        <div><strong class="is-fit">90° and 120° FOV</strong><span>Radiometric thermal and visual</span></div>
         <div><strong>2.8–12 mm</strong><span>Varifocal optical, F1.6</span></div>
         <div><strong>−10 to 50°</strong><span>Heat-pipe cooling radiator with heater</span></div>
       </div>
@@ -254,11 +253,11 @@
               <ol>
                 <li><i>01</i><div><b>Compute</b><small>Two Computing Units split inference and fusion for more throughput, with a degree of redundancy if one module is busy.</small></div></li>
                 <li><i>02</i><div><b>Cooling</b><small>A shared heat-pipe cooler services both Computing Units and exhausts to an external fan-assisted radiator. The housing stays sealed.</small></div></li>
-                <li><i>03</i><div><b>Thermal</b><small>Four radiometric IR cameras, 95° FOV each, in two time-synchronised pods for a wider field of regard.</small></div></li>
-                <li><i>04</i><div><b>Optical</b><small>Three Basler boA4096-180cc CoaXPress cameras (4096×3000) through an 8-port CXP-12 frame grabber give multi-angle colour imaging.</small></div></li>
-                <li><i>05</i><div><b>Position</b><small>9-axis IMU plus dual-antenna GNSS/RTK for survey-grade position and true heading that doesn't depend on the magnetometer.</small></div></li>
-                <li><i>06</i><div><b>Traffic</b><small>1090 MHz ADS-B with a 12 dBi collinear antenna. Cruising aircraft are often identified 200–400 km out, long before any camera can resolve them.</small></div></li>
-                <li><i>07</i><div><b>Links</b><small>Quectel RM520N-GL 5G/LTE backhaul for tracks and live video on demand, plus 433 MHz LoRa between nodes.</small></div></li>
+                <li><i>03</i><div><b>Thermal</b><small>Four radiometric IR cameras, 90° FOV each, in two time-synchronised pods for a wider field of regard.</small></div></li>
+                <li><i>04</i><div><b>Optical</b><small>Four Basler cameras through an 8-port frame grabber give multi-angle colour imaging.</small></div></li>
+                <li><i>05</i><div><b>Position</b><small>IMU with antenna GNSS for survey-grade position and true heading that doesn't depend on the magnetometer.</small></div></li>
+                <li><i>06</i><div><b>Traffic</b><small>ADS-B with an antenna. Cruising aircraft are often identified 200–400 km out, long before any camera can resolve them.</small></div></li>
+                <li><i>07</i><div><b>Links</b><small>5G/LTE backhaul for tracks and live video on demand, with LoRa between nodes.</small></div></li>
               </ol>
             </div>
             <div class="pp-subpanel" role="tabpanel" id="m3-panel-range" aria-labelledby="m3-tab-range" hidden>
@@ -274,13 +273,13 @@
             </div>
           </aside>
           <div class="pp-m1-benefits">
-            <span class="pp-mono">Pricing</span>
-            <h3>Multipod</h3>
-            <ul class="pp-unit-price">
-              <li><span>Unit</span><b>$25,000</b></li>
-              <li><span>Software license (yearly)</span><b>$5,000</b></li>
-              <li><span>Optional 50 TB storage</span><b>$7,000</b></li>
-            </ul>
+            <span class="pp-mono">Key Features</span>
+            <ol class="pp-keyfeat">
+              <li><i>01</i><div><b>Dual onboard fusion</b><small>Two Computing Units run the SEAQR AI Fusion Engine. More throughput, and the unit keeps working if one module is busy.</small></div></li>
+              <li><i>02</i><div><b>Wider thermal and optical</b><small>Four radiometric IR cameras in two pods, plus three colour cameras, time-synchronised for day, night, and poor visibility.</small></div></li>
+              <li><i>03</i><div><b>Heading and traffic</b><small>Dual-antenna GNSS for survey-grade position and true heading, with ADS-B for cooperative aircraft.</small></div></li>
+              <li><i>04</i><div><b>Links and onboard storage</b><small>5G/LTE backhaul and LoRa between nodes. Removable storage logs raw and fused data in the sealed unit.</small></div></li>
+            </ol>
             <div class="pp-quote-cta">
               <button type="button" class="button orange-button" data-quote="Tier 1 · SEAQR Multipod">Get a quote <span aria-hidden="true">↗</span></button>
               <p>Tell us about your site. We'll reply with pricing, lead time and integration options.</p>
@@ -290,7 +289,7 @@
 
         <div class="pp-specline">
           <div><strong>2×</strong><span>Computing Unit, distributed and redundant</span></div>
-          <div><strong>4×</strong><span>IR camera 640×512 in two dual pods</span></div>
+          <div><strong>4×</strong><span>IR camera in two dual pods</span></div>
           <div><strong>3× 12 MP</strong><span>Basler colour, global shutter, 180 fps</span></div>
           <div><strong>8 TB</strong><span>Removable onboard storage</span></div>
         </div>
@@ -318,8 +317,8 @@
               <p class="pp-mono">The sensor</p>
               <ol>
                 <li><i>01</i><div><b>Processing</b><small>Computing Unit, on-device ML inference.</small></div></li>
-                <li><i>02</i><div><b>Links</b><small>U-blox LTE Cat 1 cellular, multi-constellation GNSS and optional 433 MHz LoRa. C2 integration available.</small></div></li>
-                <li><i>03</i><div><b>Power</b><small>AC 100–240 V or 5 V DC, up to 25 W, with 4× 18650 backup battery. Optional PoE+.</small></div></li>
+                <li><i>02</i><div><b>Links</b><small>LTE Cat 1 cellular, GNSS and optional LoRa. C2 integration available.</small></div></li>
+                <li><i>03</i><div><b>Power</b><small>AC 100–240 V or 5 V DC, up to 25 W, with backup battery. Optional PoE+.</small></div></li>
                 <li><i>04</i><div><b>Field</b><small>IP65 enclosure, windscreens on all capsules, operates −30 °C to +50 °C. Tripod or fixed install.</small></div></li>
               </ol>
             </div>
@@ -426,81 +425,6 @@
             <span>Detect</span><i>→</i><span>Track</span><i>→</i><span>Fuse</span><i>→</i><span class="last">Hand off</span>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- COMPARE -->
-  <section class="pp-compare" id="compare" data-screen-label="Compare">
-    <div class="pp-wrap">
-      <p class="pp-eyebrow pp-mono"><span class="orange-line" aria-hidden="true"></span> Compare tiers</p>
-      <h2 class="pp-h2">Pick the watch you need<span class="o">.</span></h2>
-      <div class="pp-ctable four">
-        <div class="k"></div>
-        <div class="h"><small>Tier 0</small>Single unit</div>
-        <div class="h"><small>Tier 1</small>Multi-pod + acoustic</div>
-        <div class="h"><small>Tier 2</small>+ Radar</div>
-        <div class="h"><small>Tier 3</small>+ Interceptor</div>
-
-        <div class="k">Video unit</div>
-        <div>Model One</div>
-        <div>Model Three</div>
-        <div>Model Three</div>
-        <div>Model Three</div>
-
-        <div class="k">Compute</div>
-        <div>1× Computing Unit</div>
-        <div>2× Computing Unit</div>
-        <div>2× Computing Unit</div>
-        <div>2× Computing Unit</div>
-
-        <div class="k">Thermal</div>
-        <div>1× IR camera</div>
-        <div>4× IR camera, two pods</div>
-        <div>4× IR camera, two pods</div>
-        <div>4× IR camera, two pods</div>
-
-        <div class="k">Optical</div>
-        <div>ZWO mono + colour</div>
-        <div>3× Basler 12 MP</div>
-        <div>3× Basler 12 MP</div>
-        <div>3× Basler 12 MP</div>
-
-        <div class="k">Acoustic</div>
-        <div class="n">—</div>
-        <div class="y">Bearing + position</div>
-        <div class="y">Bearing + position</div>
-        <div class="y">Bearing + position</div>
-
-        <div class="k">Radar</div>
-        <div class="n">—</div>
-        <div class="n">—</div>
-        <div class="y">Passive + close-in active</div>
-        <div class="y">Passive + close-in active</div>
-
-        <div class="k">Interceptor</div>
-        <div class="n">—</div>
-        <div class="n">—</div>
-        <div class="n">—</div>
-        <div class="y">Partner-provided</div>
-
-        <div class="k">Storage</div>
-        <div>Optional 50 TB</div>
-        <div>8 TB removable</div>
-        <div>8 TB removable</div>
-        <div>8 TB removable</div>
-
-        <div class="k">Output</div>
-        <div>Fused, geotagged detections</div>
-        <div>Fused tracks + acoustic bearings</div>
-        <div>One fused track per target</div>
-        <div>Tracks handed to interceptors</div>
-
-        <div class="k">Software license</div>
-        <div>$5,000 / year</div>
-        <div>$5,000 / year</div>
-        <div>$5,000 / year</div>
-        <div>$5,000 / year</div>
       </div>
     </div>
   </section>
@@ -658,7 +582,7 @@
       });
 
       var links = document.querySelectorAll(".pp-subnav nav a");
-      var ids = ["overview", "tier-0", "tier-1", "tier-2", "tier-3", "compare"];
+      var ids = ["overview", "tier-0", "tier-1", "tier-2", "tier-3"];
       function spy() {
         var cur = "";
         ids.forEach(function (id) {

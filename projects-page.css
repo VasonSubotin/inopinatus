@@ -1,7 +1,7 @@
 /* SEAQR — Projects page. Requires styles.css + product-page.css */
 
 /* Hero */
-.pj-hero .pp-hero-bg { background-image: url("assets/proj-1.png"); background-position: center 60%; }
+.pj-hero .pp-hero-bg { background-image: url("assets/tripod_roof.png"); background-position: center 78%; }
 .pj-facts { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ffffff2e; }
 .pj-facts div { padding: 24px 24px 30px; border-right: 1px solid #ffffff1f; }
 .pj-facts div:first-child { padding-left: 0; }
@@ -13,7 +13,7 @@
 .pj-featured { padding: 120px 0; background: #fff; scroll-margin-top: 150px; }
 .pj-feat { display: grid; grid-template-columns: 1.15fr 1fr; gap: 56px; margin-top: 56px; align-items: stretch; }
 .pj-feat-media { position: relative; border-radius: 16px; overflow: hidden; min-height: 480px; }
-.pj-feat-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pj-feat-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 72%; }
 .pj-feat-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #051621d9 0%, transparent 45%); }
 .pj-feat-media .pj-meta { position: absolute; left: 24px; right: 24px; bottom: 22px; z-index: 1; display: flex; justify-content: space-between; color: #fff; }
 .pj-feat-media .pj-meta .pp-mono { color: #e3e7e7; }
@@ -24,7 +24,7 @@
 .pj-csr div { display: grid; grid-template-columns: 110px 1fr; gap: 18px; padding: 16px 0; border-top: 1px solid #e3e7eb; }
 .pj-csr div:last-child { border-bottom: 1px solid #e3e7eb; }
 .pj-csr dt { font: 500 10.5px/22px var(--mono); letter-spacing: 1.4px; text-transform: uppercase; color: var(--blue); }
-.pj-csr dd { font-size: 15px; line-height: 1.6; color: var(--text-dark); }
+.pj-csr dd { font-size: 15px; line-height: 1.6; color: var(--text-dark); text-align: justify; text-justify: inter-word; }
 .pj-feat-foot { margin-top: auto; padding-top: 28px; display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
 .pj-feat-foot .hero-hardware-link { color: #000; border-bottom-color: #00000033; }
 .pj-feat-foot .hero-hardware-link:hover { color: var(--orange); }
