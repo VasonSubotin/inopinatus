@@ -620,7 +620,8 @@
           .then(function (r) { return r.json(); })
           .then(function (d) {
             if (d.success === true || d.success === "true") { status.classList.add("is-ok"); status.textContent = "Thank you. We'll be in touch shortly."; form.reset(); }
-            else { throw new Error(d.message); }
+            else if (d.message && /activ/i.test(d.message)) { status.classList.add("is-err"); status.textContent = "Check andriylfedorenko@gmail.com and click Activate Form, then send this request again."; }
+            else { throw new Error(d.message || "failed"); }
           })
           .catch(function () { status.classList.add("is-err"); status.textContent = "Something went wrong. Please try again."; })
           .finally(function () { submit.disabled = false; });
