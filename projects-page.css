@@ -15,7 +15,7 @@
 .pj-feat-media { position: relative; border-radius: 16px; overflow: hidden; min-height: 480px; }
 .pj-feat-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 72%; }
 .pj-feat-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, #051621d9 0%, transparent 45%); }
-.pj-feat-media .pj-meta { position: absolute; left: 24px; right: 24px; bottom: 22px; z-index: 1; display: flex; justify-content: space-between; color: #fff; }
+.pj-feat-media .pj-meta { position: absolute; left: 24px; right: 24px; bottom: 22px; z-index: 1; display: flex; justify-content: space-between; gap: 16px; color: #fff; }
 .pj-feat-media .pj-meta .pp-mono { color: #e3e7e7; }
 .pj-feat-copy { display: flex; flex-direction: column; }
 .pj-feat-copy h3 { font-family: var(--hel); font-weight: 500; font-size: clamp(28px, 2.8vw, 38px); letter-spacing: -0.02em; line-height: 1.1; margin-top: 14px; }
@@ -100,6 +100,7 @@
   .pj-facts div { padding-left: 0; border-right: 0; border-bottom: 1px solid #ffffff1f; }
   .pj-feat, .pj-mile-grid, .pj-partners .pp-wrap { grid-template-columns: 1fr; }
   .pj-feat-media { min-height: 320px; }
+  .pj-feat-media .pj-meta { flex-direction: column; align-items: flex-start; gap: 6px; }
   .pj-mile-media { position: relative; top: 0; }
   .pj-matrix { grid-template-columns: 200px repeat(4, 90px) 160px; overflow-x: auto; }
 }
