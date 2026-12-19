@@ -1,7 +1,7 @@
 /* SEAQR — Projects page. Requires styles.css + product-page.css */
 
 /* Hero */
-.pj-hero .pp-hero-bg { background-image: url("assets/tripod_roof.png"); background-position: center 78%; }
+.pj-hero .pp-hero-bg { background-image: url("assets/tripod_roof.webp"); background-position: center 78%; }
 .pj-facts { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid #ffffff2e; }
 .pj-facts div { padding: 24px 24px 30px; border-right: 1px solid #ffffff1f; }
 .pj-facts div:first-child { padding-left: 0; }
